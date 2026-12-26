@@ -41,3 +41,7 @@ go build -o "$dir/bin/bge" ./cmd/bge
 Keep the operator running. Paste its entire private play command into a second fresh terminal on the same machine. It enters the directory that grants access to A. Enter `1` to preview Finish and `y` to commit. Look for game over. To see the revision 2 receipt as well, insert ` --details` immediately after `-s A` in the printed command before running it. Type `stop` at the operator. Keep the store outside version control.
 
 [Trust and reporting](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Local CI](ci/README.md) · [External provider protocol](provider/PROTOCOL.md)
+
+## License
+
+Apache License 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).

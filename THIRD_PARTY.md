@@ -1,6 +1,6 @@
 # Source inventory
 
-This register covers the standalone source tree. [go.mod](go.mod) declares no dependency modules. A missing module dependency alone cannot establish authorship. No project license has been selected here.
+This register covers the standalone source tree. [go.mod](go.mod) declares no dependency modules. A missing module dependency alone cannot establish authorship. The project itself is licensed under the [Apache License 2.0](LICENSE).
 
 | Component | Version | License or terms | Use and changes |
 | --- | --- | --- | --- |
