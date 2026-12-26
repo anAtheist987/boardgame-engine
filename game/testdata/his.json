@@ -1,0 +1,5 @@
+{
+  "Replace": {
+    "games/his/play/slim_test.go": "engine/game/testdata/his_test.go"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "Replace": {
+    "kernel/exec/canon_parents.go": "internal/tools/canongen/testdata/parents.go",
+    "kernel/wire/canon_private_test.go": "internal/tools/canongen/testdata/parents_test.go"
+  }
+}

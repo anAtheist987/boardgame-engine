@@ -1,0 +1,9 @@
+{
+  "Replace": {
+    "examples/demo/testdata/original/game.go": "BASE/engine/examples/demo/game.go",
+    "examples/demo/testdata/original/provider.go": "BASE/engine/examples/demo/provider.go",
+    "examples/demo/testdata/original/rules.go": "BASE/engine/examples/demo/rules.go",
+    "examples/demo/direct_test.go": "game/testdata/demo/direct_test.go",
+    "examples/demo/parity_test.go": "game/testdata/demo/parity_test.go"
+  }
+}

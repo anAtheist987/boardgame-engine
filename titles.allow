@@ -1,0 +1,9 @@
+unstable/host/marker_fixture.go:63 {"wr_lab_m01_draft", "wr_lab_draft_isolation", "resample_planning_after_ussr_bid", | Stage 2 private marker fixture extraction
+unstable/host/marker_fixture.go:64 "USSR", "hidden_bid", "row1", "", [3]string{"0", "1", "2"}, | Stage 2 private marker fixture extraction
+unstable/host/marker_fixture.go:66 {"wr_lab_m03_flow", "wr_lab_rank_pay_reveal", "resample_post_bid_hidden_order", | Stage 2 private marker fixture extraction
+unstable/host/marker_fixture.go:67 "JPN", "hidden_order", "row2", "65", [3]string{`"J3"`, `"J4"`, `"J5"`}, | Stage 2 private marker fixture extraction
+unstable/host/marker_fixture.go:87 if err != nil || pair != d.FixtureDigest || d.V != 1 || d.Observer != "GBR" || | Stage 2 private marker fixture extraction
+unstable/host/marker_fixture.go:99 if c.V != 1 || c.Scope != "WR_LAB_ONLY" || c.Policy != d.Policy || | Stage 2 private marker fixture extraction
+unstable/host/marker_fixture.go:195 r.Game = "WR" | Stage 2 private marker fixture extraction
+unstable/host/marker_fixture.go:223 return err == nil && t.role == "sample" && observer == "GBR" && h == t.sample && seq == int64(len(t.writes)) | Stage 2 private marker fixture extraction
+unstable/host/markers.go:78 if err != nil || f.Versions.Game != "WR" || s.Register(f) != nil { | Stage 2 private marker fixture extraction

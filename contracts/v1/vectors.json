@@ -1,0 +1,233 @@
+[
+  {
+    "kind": "request",
+    "name": "new",
+    "input": "{\"v\":1,\"cmd\":\"new\",\"match\":\"m1\",\"seat\":\"A\",\"commandId\":\"demo_create_0001\",\"game\":\"DEMO\",\"config\":{\"scenario\":\"single\",\"seats\":[\"A\"],\"variants\":{}}}",
+    "canonical": "{\"cmd\":\"new\",\"commandId\":\"demo_create_0001\",\"config\":{\"scenario\":\"single\",\"seats\":[\"A\"],\"variants\":{}},\"game\":\"DEMO\",\"match\":\"m1\",\"seat\":\"A\",\"v\":1}",
+    "digest": "sha256:d5e0abb26b56e2d39d24067f9dd56f092ac16629c76f65565d46dc1bbb4210ec"
+  },
+  {
+    "kind": "request",
+    "name": "view",
+    "input": "{\"v\":1,\"cmd\":\"view\",\"match\":\"m1\",\"seat\":\"A\"}",
+    "canonical": "{\"cmd\":\"view\",\"match\":\"m1\",\"seat\":\"A\",\"v\":1}",
+    "digest": "sha256:036b3df9d3f223a3d5f33a9208204d12801a063725afc8bd0b7a9ffbe5576b2b"
+  },
+  {
+    "kind": "request",
+    "name": "expand",
+    "input": "{\"v\":1,\"cmd\":\"expand\",\"match\":\"m1\",\"seat\":\"A\",\"basis\":\"p1@1\",\"path\":[],\"cursor\":null}",
+    "canonical": "{\"basis\":\"p1@1\",\"cmd\":\"expand\",\"cursor\":null,\"match\":\"m1\",\"path\":[],\"seat\":\"A\",\"v\":1}",
+    "digest": "sha256:6c6165e585e85cc2877ac687e01c95149b18852eb35ef37e60b3a793221da0f6"
+  },
+  {
+    "kind": "request",
+    "name": "preview",
+    "input": "{\"v\":1,\"cmd\":\"preview\",\"match\":\"m1\",\"seat\":\"A\",\"basis\":\"p1@1\",\"action\":{\"kind\":\"finish\",\"path\":[{\"name\":\"kind\",\"ids\":[\"finish\"]}]}}",
+    "canonical": "{\"action\":{\"kind\":\"finish\",\"path\":[{\"ids\":[\"finish\"],\"name\":\"kind\"}]},\"basis\":\"p1@1\",\"cmd\":\"preview\",\"match\":\"m1\",\"seat\":\"A\",\"v\":1}",
+    "digest": "sha256:9ca583a1c565c00c5808a922df81a112c00d012ecfe11eac245747100270dc6e"
+  },
+  {
+    "kind": "request",
+    "name": "commit",
+    "input": "{\"v\":1,\"cmd\":\"commit\",\"match\":\"m1\",\"seat\":\"A\",\"basis\":\"p1@1\",\"commandId\":\"demo_finish_0001\",\"action\":{\"kind\":\"finish\",\"path\":[{\"name\":\"kind\",\"ids\":[\"finish\"]}]}}",
+    "canonical": "{\"action\":{\"kind\":\"finish\",\"path\":[{\"ids\":[\"finish\"],\"name\":\"kind\"}]},\"basis\":\"p1@1\",\"cmd\":\"commit\",\"commandId\":\"demo_finish_0001\",\"match\":\"m1\",\"seat\":\"A\",\"v\":1}",
+    "digest": "sha256:b8712e210b7446839fb64957897074599a24262be8b6e44498ec14e1781ba819"
+  },
+  {
+    "kind": "response",
+    "name": "view-reply",
+    "input": "{\"v\":1,\"ok\":true,\"rev\":1,\"data\":{\"view\":{\"entities\":[],\"zones\":[],\"tracks\":[],\"panels\":[],\"prompts\":[{\"id\":\"p1\",\"ver\":1,\"seat\":\"A\",\"join\":\"ordered\",\"tags\":[\"forced\"],\"ruleRef\":[\"DEMO:rules#1\"]}]},\"controls\":[],\"privacy\":\"certified\"},\"now\":{\"yours\":[\"p1\"],\"waitingOn\":[],\"where\":[\"play\"]},\"next\":[\"bge expand -m m1 -s A --basis p1@1\"],\"links\":{\"view\":\"bge view -m m1 -s A\"}}",
+    "canonical": "{\"data\":{\"controls\":[],\"privacy\":\"certified\",\"view\":{\"entities\":[],\"panels\":[],\"prompts\":[{\"id\":\"p1\",\"join\":\"ordered\",\"ruleRef\":[\"DEMO:rules#1\"],\"seat\":\"A\",\"tags\":[\"forced\"],\"ver\":1}],\"tracks\":[],\"zones\":[]}},\"links\":{\"view\":\"bge view -m m1 -s A\"},\"next\":[\"bge expand -m m1 -s A --basis p1@1\"],\"now\":{\"waitingOn\":[],\"where\":[\"play\"],\"yours\":[\"p1\"]},\"ok\":true,\"rev\":1,\"v\":1}",
+    "digest": "sha256:255588c9202f44b7551de3e31dead0c0904342738aa9326be7dfb82ac138dafd"
+  },
+  {
+    "kind": "response",
+    "name": "expand-reply",
+    "input": "{\"v\":1,\"ok\":true,\"rev\":1,\"data\":{\"node\":{\"slot\":{\"name\":\"kind\",\"kind\":\"enum\",\"ruleRef\":[\"DEMO:rules#1\"]},\"options\":[{\"id\":\"finish\",\"label\":\"Finish\",\"path\":[{\"name\":\"kind\",\"ids\":[\"finish\"]}],\"leaf\":true}],\"total\":1,\"cursor\":null,\"completeness\":\"exact\"}},\"now\":{\"yours\":[\"p1\"],\"waitingOn\":[],\"where\":[\"play\"]},\"next\":[\"bge view -m m1 -s A\"],\"links\":{}}",
+    "canonical": "{\"data\":{\"node\":{\"completeness\":\"exact\",\"cursor\":null,\"options\":[{\"id\":\"finish\",\"label\":\"Finish\",\"leaf\":true,\"path\":[{\"ids\":[\"finish\"],\"name\":\"kind\"}]}],\"slot\":{\"kind\":\"enum\",\"name\":\"kind\",\"ruleRef\":[\"DEMO:rules#1\"]},\"total\":1}},\"links\":{},\"next\":[\"bge view -m m1 -s A\"],\"now\":{\"waitingOn\":[],\"where\":[\"play\"],\"yours\":[\"p1\"]},\"ok\":true,\"rev\":1,\"v\":1}",
+    "digest": "sha256:b3557a883326cd29a75c9896173cf0f08a866f887602a24089a072bc78f0f555"
+  },
+  {
+    "kind": "response",
+    "name": "preview-reply",
+    "input": "{\"v\":1,\"ok\":true,\"rev\":1,\"data\":{\"events\":[{\"kind\":\"ended\",\"source\":\"engine\",\"ruleRef\":[\"DEMO:rules#1\"],\"fields\":{}}],\"stop\":null,\"irreversible\":false},\"now\":{\"yours\":[\"p1\"],\"waitingOn\":[],\"where\":[\"play\"]},\"next\":[\"bge view -m m1 -s A\"],\"links\":{}}",
+    "canonical": "{\"data\":{\"events\":[{\"fields\":{},\"kind\":\"ended\",\"ruleRef\":[\"DEMO:rules#1\"],\"source\":\"engine\"}],\"irreversible\":false,\"stop\":null},\"links\":{},\"next\":[\"bge view -m m1 -s A\"],\"now\":{\"waitingOn\":[],\"where\":[\"play\"],\"yours\":[\"p1\"]},\"ok\":true,\"rev\":1,\"v\":1}",
+    "digest": "sha256:d0ade0cc34eddd763cddf090105790c68471ca14e27694baec3ff1a22c47cb2a"
+  },
+  {
+    "kind": "response",
+    "name": "commit-reply",
+    "input": "{\"v\":1,\"ok\":true,\"rev\":2,\"receipt\":{\"commandId\":\"demo_finish_0001\",\"rev\":2,\"events\":[2,2],\"viewHash\":\"sha256:a9aa1c7908d5f301380857af66fa90ec54c4fdada6c8f6d722664013a66ba8e9\"},\"data\":{\"view\":{\"entities\":[],\"zones\":[],\"tracks\":[],\"panels\":[],\"prompts\":[]},\"events\":[{\"eventId\":2,\"rev\":2,\"event\":{\"kind\":\"ended\",\"source\":\"engine\",\"ruleRef\":[\"DEMO:rules#1\"],\"fields\":{}}}]},\"now\":{\"yours\":[],\"waitingOn\":[],\"where\":[\"terminal\"]},\"next\":[],\"links\":{}}",
+    "canonical": "{\"data\":{\"events\":[{\"event\":{\"fields\":{},\"kind\":\"ended\",\"ruleRef\":[\"DEMO:rules#1\"],\"source\":\"engine\"},\"eventId\":2,\"rev\":2}],\"view\":{\"entities\":[],\"panels\":[],\"prompts\":[],\"tracks\":[],\"zones\":[]}},\"links\":{},\"next\":[],\"now\":{\"waitingOn\":[],\"where\":[\"terminal\"],\"yours\":[]},\"ok\":true,\"receipt\":{\"commandId\":\"demo_finish_0001\",\"events\":[2,2],\"rev\":2,\"viewHash\":\"sha256:a9aa1c7908d5f301380857af66fa90ec54c4fdada6c8f6d722664013a66ba8e9\"},\"rev\":2,\"v\":1}",
+    "digest": "sha256:01ed2cd2cfa9dda789df1b1a2cef048ed178389ec2170b8ef399a8b49699b7f1"
+  },
+  {
+    "kind": "response",
+    "name": "stale-basis",
+    "input": "{\"v\":1,\"ok\":false,\"rev\":2,\"reject\":{\"code\":\"STALE_BASIS\",\"ruleRef\":[\"BGE:wire#basis\"],\"slot\":null,\"message\":\"This prompt has closed.\",\"fix\":[\"bge view -m m1 -s A\"]},\"now\":{\"yours\":[],\"waitingOn\":[],\"where\":[\"terminal\"]},\"next\":[],\"links\":{\"view\":\"bge view -m m1 -s A\"}}",
+    "canonical": "{\"links\":{\"view\":\"bge view -m m1 -s A\"},\"next\":[],\"now\":{\"waitingOn\":[],\"where\":[\"terminal\"],\"yours\":[]},\"ok\":false,\"reject\":{\"code\":\"STALE_BASIS\",\"fix\":[\"bge view -m m1 -s A\"],\"message\":\"This prompt has closed.\",\"ruleRef\":[\"BGE:wire#basis\"],\"slot\":null},\"rev\":2,\"v\":1}",
+    "digest": "sha256:84c46c90eeb651ef585a48865efa1ab9552e88b67a184e0ed7775132b1804fd3"
+  },
+  {
+    "kind": "request",
+    "name": "draft-remove",
+    "input": "{\"v\":1,\"cmd\":\"draft\",\"match\":\"m2\",\"seat\":\"A\",\"basis\":\"p7@3\",\"commandId\":\"demo_remove_0001\",\"action\":{\"kind\":\"draft.remove\",\"path\":[{\"name\":\"kind\",\"ids\":[\"draft.remove\"]},{\"name\":\"itemId\",\"ids\":[\"row2\"]}]}}",
+    "canonical": "{\"action\":{\"kind\":\"draft.remove\",\"path\":[{\"ids\":[\"draft.remove\"],\"name\":\"kind\"},{\"ids\":[\"row2\"],\"name\":\"itemId\"}]},\"basis\":\"p7@3\",\"cmd\":\"draft\",\"commandId\":\"demo_remove_0001\",\"match\":\"m2\",\"seat\":\"A\",\"v\":1}",
+    "digest": "sha256:00c8a2013ebc73e147ddb1eca43b3fa3166ec175aec3a36f312b96d348cfa4c4"
+  },
+  {
+    "kind": "request",
+    "name": "undo",
+    "input": "{\"v\":1,\"cmd\":\"undo\",\"match\":\"m3\",\"seat\":\"A\",\"basis\":\"ctl.undo@5\",\"commandId\":\"demo_revert_0001\",\"to\":4}",
+    "canonical": "{\"basis\":\"ctl.undo@5\",\"cmd\":\"undo\",\"commandId\":\"demo_revert_0001\",\"match\":\"m3\",\"seat\":\"A\",\"to\":4,\"v\":1}",
+    "digest": "sha256:4e73b7d9bfb121f6aa7a1c7bf24238c5892c86f8e56b80b936f8343804b2c5dc"
+  },
+  {
+    "kind": "request",
+    "name": "log",
+    "input": "{\"v\":1,\"cmd\":\"log\",\"match\":\"m1\",\"seat\":\"A\",\"after\":1,\"limit\":10}",
+    "canonical": "{\"after\":1,\"cmd\":\"log\",\"limit\":10,\"match\":\"m1\",\"seat\":\"A\",\"v\":1}",
+    "digest": "sha256:5e5774dc0fad5de7b844288ee69ee7c7254b29d01894997ddbc9821f38f57c66"
+  },
+  {
+    "kind": "request",
+    "name": "wait",
+    "input": "{\"v\":1,\"cmd\":\"wait\",\"match\":\"m1\",\"seat\":\"A\",\"after\":1,\"timeout\":1500}",
+    "canonical": "{\"after\":1,\"cmd\":\"wait\",\"match\":\"m1\",\"seat\":\"A\",\"timeout\":1500,\"v\":1}",
+    "digest": "sha256:2a1312aec8c4c8ff18f8d6cb60061d7fba95733ad21a559319edb4d53d0633c0"
+  },
+  {
+    "kind": "request",
+    "name": "rule",
+    "input": "{\"v\":1,\"cmd\":\"rule\",\"game\":\"HIS\",\"ref\":\"HIS:rules#13.2\"}",
+    "canonical": "{\"cmd\":\"rule\",\"game\":\"HIS\",\"ref\":\"HIS:rules#13.2\",\"v\":1}",
+    "digest": "sha256:3b1cb5239e7fdf7b0169c127457060a60e07320039bba537448443c4f8ba3bd5"
+  },
+  {
+    "kind": "request",
+    "name": "why",
+    "input": "{\"v\":1,\"cmd\":\"why\",\"match\":\"m1\",\"seat\":\"A\",\"eventId\":2}",
+    "canonical": "{\"cmd\":\"why\",\"eventId\":2,\"match\":\"m1\",\"seat\":\"A\",\"v\":1}",
+    "digest": "sha256:a3a45a007d7996fd48988925ce8f752b95f86ec80b8de51cdbc05f3d5e821196"
+  },
+  {
+    "kind": "request",
+    "name": "doctor",
+    "input": "{\"v\":1,\"cmd\":\"doctor\"}",
+    "canonical": "{\"cmd\":\"doctor\",\"v\":1}",
+    "digest": "sha256:96ad655bd73c21fd038e951ffbb0b1161c1aa67bad83a33db58c1477dde8c26e"
+  },
+  {
+    "kind": "request",
+    "name": "table-activity",
+    "input": "{\"v\":1,\"cmd\":\"table\",\"match\":\"m1\",\"seat\":\"A\",\"op\":\"activity\",\"commandId\":\"demo_speech_0001\",\"input\":\"speech\"}",
+    "canonical": "{\"cmd\":\"table\",\"commandId\":\"demo_speech_0001\",\"input\":\"speech\",\"match\":\"m1\",\"op\":\"activity\",\"seat\":\"A\",\"v\":1}",
+    "digest": "sha256:925d7ee40e7ba4e30f91ce85b845b6c3c557edc11c83a4056db54b6924cead38"
+  },
+  {
+    "kind": "response",
+    "name": "table-activity-reply",
+    "input": "{\"v\":1,\"ok\":true,\"rev\":1,\"data\":{\"leaseMs\":15000,\"ack\":{\"commandId\":\"demo_speech_0001\"}},\"now\":{\"yours\":[\"p1\"],\"waitingOn\":[],\"where\":[\"play\"]},\"next\":[\"bge view -m m1 -s A\"],\"links\":{}}",
+    "canonical": "{\"data\":{\"ack\":{\"commandId\":\"demo_speech_0001\"},\"leaseMs\":15000},\"links\":{},\"next\":[\"bge view -m m1 -s A\"],\"now\":{\"waitingOn\":[],\"where\":[\"play\"],\"yours\":[\"p1\"]},\"ok\":true,\"rev\":1,\"v\":1}",
+    "digest": "sha256:07523398f64a1b26812a9641f8c24bc062b4d48af6552aad70b6073d5e4ebd50"
+  },
+  {
+    "kind": "value",
+    "name": "receipt-view",
+    "input": "{\"entities\":[],\"zones\":[],\"tracks\":[],\"panels\":[],\"prompts\":[]}",
+    "canonical": "{\"entities\":[],\"panels\":[],\"prompts\":[],\"tracks\":[],\"zones\":[]}",
+    "digest": "sha256:a9aa1c7908d5f301380857af66fa90ec54c4fdada6c8f6d722664013a66ba8e9"
+  },
+  {
+    "kind": "value",
+    "name": "utf8-key-order",
+    "input": "{\"\\ud83d\\ude00\":1,\"\\ue000\":2,\"é\":3,\"e\\u0301\":4,\"Z\":5}",
+    "canonical": "{\"Z\":5,\"é\":4,\"é\":3,\"\":2,\"😀\":1}",
+    "digest": "sha256:bb4a323d06002b91301aaac6e69b14a2c614cc67b27874dc255493582222cf1d"
+  },
+  {
+    "kind": "value",
+    "name": "escapes",
+    "input": "[\"\\u0000\\u0001\\u0002\\u0003\\u0004\\u0005\\u0006\\u0007\\b\\t\\n\\u000b\\f\\r\\u000e\\u000f\\u0010\\u0011\\u0012\\u0013\\u0014\\u0015\\u0016\\u0017\\u0018\\u0019\\u001a\\u001b\\u001c\\u001d\\u001e\\u001f\",\"\\\"/\\\\<>&\",\"中文\u2028\u2029\"]",
+    "canonical": "[\"\\u0000\\u0001\\u0002\\u0003\\u0004\\u0005\\u0006\\u0007\\u0008\\u0009\\u000a\\u000b\\u000c\\u000d\\u000e\\u000f\\u0010\\u0011\\u0012\\u0013\\u0014\\u0015\\u0016\\u0017\\u0018\\u0019\\u001a\\u001b\\u001c\\u001d\\u001e\\u001f\",\"\\\"/\\\\<>&\",\"中文\u2028\u2029\"]",
+    "digest": "sha256:44c5c9e246aac79c2346b9e1e7438121ebd0b0b7625ee92b672c4ffaef084d8e"
+  },
+  {
+    "kind": "value",
+    "name": "signed-integers",
+    "input": "{\"z\":null,\"a\":[-9007199254740991,0,9007199254740991,true,false]}",
+    "canonical": "{\"a\":[-9007199254740991,0,9007199254740991,true,false],\"z\":null}",
+    "digest": "sha256:df93914ef2736bebbf0d6d4055c72f3a373b9451e131809c6d154052a7789afb"
+  },
+  {
+    "kind": "request",
+    "name": "expand-defaults",
+    "input": " {\"v\":1,\"cmd\":\"expand\",\"match\":\"m1\",\"seat\":\"A\",\"basis\":\"p1@1\"}\r\n",
+    "canonical": "{\"basis\":\"p1@1\",\"cmd\":\"expand\",\"cursor\":null,\"match\":\"m1\",\"path\":[],\"seat\":\"A\",\"v\":1}",
+    "digest": "sha256:6c6165e585e85cc2877ac687e01c95149b18852eb35ef37e60b3a793221da0f6"
+  },
+  {
+    "kind": "request",
+    "name": "log-defaults",
+    "input": "{\"v\":1,\"cmd\":\"log\",\"match\":\"m1\",\"seat\":\"A\"}",
+    "canonical": "{\"after\":0,\"cmd\":\"log\",\"limit\":50,\"match\":\"m1\",\"seat\":\"A\",\"v\":1}",
+    "digest": "sha256:f706a36dddd7f2a7f7ba0c533eb1a387cadf7271e98b62eb83cf38358c77be9b"
+  },
+  {
+    "kind": "request",
+    "name": "grep-default",
+    "input": "{\"v\":1,\"cmd\":\"rule\",\"game\":\"DEMO\",\"grep\":\"finish\"}",
+    "canonical": "{\"cmd\":\"rule\",\"game\":\"DEMO\",\"grep\":\"finish\",\"regex\":false,\"v\":1}",
+    "digest": "sha256:a2ec921f1b2024f9f4c41b8dd4559c61c81a233779b6d4a92e2a6fe36e3f7bec"
+  },
+  {
+    "kind": "request",
+    "name": "policy-defaults",
+    "input": "{\"v\":1,\"cmd\":\"table\",\"match\":\"m1\",\"seat\":\"A\",\"op\":\"configure\",\"commandId\":\"demo_policy_0001\",\"policy\":{}}",
+    "canonical": "{\"cmd\":\"table\",\"commandId\":\"demo_policy_0001\",\"match\":\"m1\",\"op\":\"configure\",\"policy\":{\"enabled\":false,\"level\":\"L2\",\"orders\":[],\"overrides\":{}},\"seat\":\"A\",\"v\":1}",
+    "digest": "sha256:9176dc3bd103f48e2296f31dbac6cf40e57127a22f95875b3f82c2cc97bd7e1f"
+  },
+  {
+    "kind": "request",
+    "name": "wait-omitted-after",
+    "input": "{\"v\":1,\"cmd\":\"wait\",\"match\":\"m1\",\"seat\":\"A\",\"timeout\":1}",
+    "canonical": "{\"cmd\":\"wait\",\"match\":\"m1\",\"seat\":\"A\",\"timeout\":1,\"v\":1}",
+    "digest": "sha256:aa6a9e7aebdddb67f9605f442aff6232392fdf25bb3920eef5562e0f6832e59f"
+  },
+  {
+    "kind": "request",
+    "name": "wait-zero-after",
+    "input": "{\"v\":1,\"cmd\":\"wait\",\"match\":\"m1\",\"seat\":\"A\",\"timeout\":1,\"after\":0}",
+    "canonical": "{\"after\":0,\"cmd\":\"wait\",\"match\":\"m1\",\"seat\":\"A\",\"timeout\":1,\"v\":1}",
+    "digest": "sha256:8cde39e12db9fd1b049510da3efd77a4f230c49ae3fbb9b44ab787570795bbe8"
+  },
+  {
+    "name": "table-status",
+    "kind": "request",
+    "input": "{\"v\":1,\"cmd\":\"table\",\"match\":\"m1\",\"seat\":\"A\",\"op\":\"status\"}",
+    "canonical": "{\"cmd\":\"table\",\"match\":\"m1\",\"op\":\"status\",\"seat\":\"A\",\"v\":1}",
+    "digest": "sha256:6dc6a46ece52afd5951cf2eafb35c274714effcd9135023a98e9661fd5f70776"
+  },
+  {
+    "name": "table-revoke",
+    "kind": "request",
+    "input": "{\"v\":1,\"cmd\":\"table\",\"match\":\"m1\",\"seat\":\"A\",\"op\":\"revoke\",\"commandId\":\"demo_revoke_0001\"}",
+    "canonical": "{\"cmd\":\"table\",\"commandId\":\"demo_revoke_0001\",\"match\":\"m1\",\"op\":\"revoke\",\"seat\":\"A\",\"v\":1}",
+    "digest": "sha256:e755f98b641c5db5161d3ed0f3c8de6998e22e7eb29d838d855769a1bead8c4c"
+  },
+  {
+    "name": "table-send",
+    "kind": "request",
+    "input": "{\"v\":1,\"cmd\":\"table\",\"match\":\"m1\",\"seat\":\"A\",\"op\":\"send\",\"commandId\":\"demo_send_000001\",\"channel\":\"public\",\"window\":\"w1\",\"text\":\"Ready.\"}",
+    "canonical": "{\"channel\":\"public\",\"cmd\":\"table\",\"commandId\":\"demo_send_000001\",\"match\":\"m1\",\"op\":\"send\",\"seat\":\"A\",\"text\":\"Ready.\",\"v\":1,\"window\":\"w1\"}",
+    "digest": "sha256:4e8e5b73b7078abe6b3dbdf5200d74044deac8b994f92feaaa565830edad9ff1"
+  },
+  {
+    "name": "table-inbox",
+    "kind": "request",
+    "input": "{\"v\":1,\"cmd\":\"table\",\"match\":\"m1\",\"seat\":\"A\",\"op\":\"inbox\",\"channel\":\"public\",\"after\":0}",
+    "canonical": "{\"after\":0,\"channel\":\"public\",\"cmd\":\"table\",\"match\":\"m1\",\"op\":\"inbox\",\"seat\":\"A\",\"v\":1}",
+    "digest": "sha256:fa5b18c13449e762e5a39a09528a373e388bcf5059430404a24fd0f2cc3fcad5"
+  }
+]

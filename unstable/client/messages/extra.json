@@ -1,0 +1,18 @@
+{
+  "USAGE": {"what": "I couldn't read that command.", "why": "Check the command name and its arguments.", "next": ["bge --help"]},
+  "USAGE.command": {"what": "Check the arguments for {command}.", "why": "A required value is missing or an option is invalid.", "next": ["bge {command} --help"]},
+  "USAGE.language": {"what": "I couldn't select that language.", "why": "Choose en or zh once with --lang.", "next": ["bge --lang en --help"]},
+  "NOT_YOURS": {"what": "This seat isn't available to you.", "why": "The table couldn't confirm your access.", "next": ["Ask the operator for a new play command."]},
+  "INTERNAL": {"what": "I couldn't complete the request.", "why": "The client or table encountered an unexpected problem.", "next": ["Check the table and its log before trying again."]},
+  "STORE_FAULT.demo": {"what": "I couldn't open or save DEMO.", "why": "Another window may be playing or your home directory may be unwritable.", "next": ["Check your home directory and close any other DEMO session.", "bge start demo"]},
+  "RULES_PINNED": {"what": "I couldn't load the required rules.", "why": "The installed edition is missing or differs from the table's copy.", "next": ["Ask the operator to restore the matching index."]},
+  "UNKNOWN_REF": {"what": "I couldn't find that reference.", "why": "No unique rule or visible event matches it.", "next": ["Check the reference in the rule list or event log."]},
+  "UNKNOWN_REF.event": {"what": "I couldn't explain that event.", "why": "It isn't in the visible log for this seat.", "next": ["Enter l 0 to see the event numbers."]},
+  "UNSUPPORTED": {"what": "That operation is unavailable.", "why": "This installation or table doesn't offer it.", "next": ["bge --help"]},
+  "UNSUPPORTED.explain": {"what": "No public description is available.", "why": "This build has no explanation for that title and item.", "next": ["bge rule {game}"]},
+  "UNSUPPORTED.bound": {"what": "The seat requires its pinned rules.", "why": "This local lookup can't verify the table's edition.", "next": ["Use a full rule reference from the seat view or open a fresh unbound shell."]},
+  "GAME": {"what": "The game declined that choice.", "why": "The current rules or position prevent it.", "next": ["Review the cited rule and choose a listed option."]},
+  "PLAY.confirm": {"what": "No change.", "why": "A preview needs confirmation.", "next": ["Enter y to confirm or n to go back."]},
+  "PLAY.saved": {"what": "DEMO saved your confirmed moves.", "why": "Unconfirmed choices are discarded.", "next": ["bge start demo"]},
+  "INTERNAL.turn": {"what": "I couldn't confirm that this seat is still connected.", "why": "The table may have stopped or your access may have ended.", "next": ["Stop and ask the person running the table to check your seat before continuing."]}
+}

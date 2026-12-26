@@ -1,0 +1,8 @@
+{
+ "Replace": {
+  "games/his/play/slim_test.go": "engine/game/testdata/his_test.go",
+  "games/his/play/his_rules_test.go": "engine/game/testdata/his_rules_test.go",
+  "games/his/play/his_diff_test.go": "engine/game/testdata/his_diff_test.go",
+  "games/his/play/slim2_test.go": "engine/game/testdata/slim2_test.go"
+ }
+}

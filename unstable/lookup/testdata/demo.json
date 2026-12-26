@@ -1,0 +1,49 @@
+{
+  "exactChecks": [
+    {
+      "query": "DEMO:rules#1",
+      "wantRef": "DEMO:rules#1",
+      "wantEffective": [
+        "DEMO:rules#1"
+      ]
+    }
+  ],
+  "shorthandChecks": [
+    {
+      "query": "1",
+      "wantRef": "DEMO:rules#1",
+      "wantEffective": [
+        "DEMO:rules#1"
+      ]
+    }
+  ],
+  "unknownChecks": [
+    "DEMO:rules#2",
+    "DEMO:rules#01",
+    "HIS:rules#13.2"
+  ],
+  "grepChecks": [
+    {
+      "pattern": "finish",
+      "regex": false,
+      "wantRefs": [
+        "DEMO:rules#1"
+      ]
+    },
+    {
+      "pattern": "ended",
+      "regex": false,
+      "wantRefs": [
+        "DEMO:rules#1"
+      ]
+    }
+  ],
+  "whyRefChecks": [
+    {
+      "ref": "1",
+      "wantRuleRef": [
+        "DEMO:rules#1"
+      ]
+    }
+  ]
+}

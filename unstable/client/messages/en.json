@@ -1,0 +1,558 @@
+{
+  "USAGE.no_args": {
+    "what": "BGE lets you play tabletop board games and look up their rules right here.",
+    "why": "",
+    "next": [
+      "bge start demo",
+      "bge rule demo --human",
+      "bge rule demo 1 --human"
+    ]
+  },
+  "HELP.top_level": {
+    "what": "Play a board game in this window or look up any installed rulebook.",
+    "why": "Run bge start demo to start or resume a quick one-move game with no setup, and use bge rule GAME to browse rules without opening a table.",
+    "next": [
+      "bge start demo",
+      "bge rule demo"
+    ]
+  },
+  "USAGE.unknown_command": {
+    "what": "That command is not recognized.",
+    "why": "Check the spelling of the first word after bge, or run bge by itself to see the three main commands.",
+    "next": [
+      "bge"
+    ]
+  },
+  "NOT_YOURS.no_table_view": {
+    "what": "No table is open here yet.",
+    "why": "Start a game right here with bge start demo, or run bge by itself to see what you can do.",
+    "next": [
+      "bge start demo",
+      "bge"
+    ]
+  },
+  "NOT_YOURS.no_table_rule": {
+    "what": "Opening a table's rulebook here needs an open table first.",
+    "why": "To read public rules from anywhere without a table, run bge rule GAME REF or list them with bge rule {game}; to read a table's rules, open a table first.",
+    "next": [
+      "bge rule {game}",
+      "bge start demo"
+    ]
+  },
+  "NOT_YOURS.no_table_play": {
+    "what": "No table is open here to join.",
+    "why": "Run bge start demo to play or resume a solo game in this window, or use the play command from the person running a shared table.",
+    "next": [
+      "bge start demo"
+    ]
+  },
+  "USAGE.operator_no_args": {
+    "what": "Opening a hosted table needs a save folder, a match name, a game name, and at least one seat.",
+    "why": "If you just want to play a solo game here without extra options, run bge start demo instead.",
+    "next": [
+      "bge start demo",
+      "bge operator --help"
+    ]
+  },
+  "USAGE.play_no_args": {
+    "what": "Joining a hosted table requires both a match name and your seat name.",
+    "why": "To play or resume a solo game in this window without those options, run bge start demo.",
+    "next": [
+      "bge start demo",
+      "bge play --help"
+    ]
+  },
+  "INTERNAL.table_stopped": {
+    "what": "The table has stopped, so this window can no longer reach it.",
+    "why": "Your confirmed moves are saved: run bge start demo again to resume a solo table, or ask the person running a shared table to restart it.",
+    "next": [
+      "bge start demo"
+    ]
+  },
+  "NOT_YOURS.wrong_directory": {
+    "what": "This folder is not connected to an active seat.",
+    "why": "Run bge start demo again to open or resume a solo game from anywhere, or ask the person running a shared table for a fresh play command.",
+    "next": [
+      "bge start demo"
+    ]
+  },
+  "NOT_YOURS.wrong_match_or_seat": {
+    "what": "This table does not recognize seat {seat} in match {match}.",
+    "why": "The match or seat you typed does not match the seat connected to this window.",
+    "next": [
+      "Check the match and seat names from the person running the table.",
+      "bge start demo"
+    ]
+  },
+  "NOT_YOURS.no_table_view_human": {
+    "what": "No table is open here yet.",
+    "why": "Run bge start demo to start or resume a game in this window, or browse rules anywhere with bge rule demo.",
+    "next": [
+      "bge start demo",
+      "bge rule demo"
+    ]
+  },
+  "RULES_PINNED.rule_missing_ledger": {
+    "what": "The {game} rulebook cannot be opened because part of this installation is missing.",
+    "why": "This copy of BGE is missing the {game} rulebook or its rulings file, so it cannot be fixed from here.",
+    "next": [
+      "Ask whoever installed BGE or runs the table to restore the {game} rulebook and rulings files, and tell them which game failed to open.",
+      "bge rule demo"
+    ]
+  },
+  "WAIT.play_waiting": {
+    "what": "It is another seat's turn right now.",
+    "why": "You have no move to make until that seat finishes.",
+    "next": [
+      "Type w 1000 to wait 1 second for an update, or v to check again.",
+      "Type l to read the game log, or q to step away for now."
+    ]
+  },
+  "TERMINAL.play_game_over": {
+    "what": "The game is over and the final board is saved.",
+    "why": "No new moves remain, though you can still undo the last move if an undo choice is listed above.",
+    "next": [
+      "Type q to leave the table, or enter 1 to undo if undo is shown.",
+      "Type l to read the full game log."
+    ]
+  },
+  "NOT_YOURS.conflicting_endpoint": {
+    "what": "This window points to two different tables, so it cannot tell which seat to open.",
+    "why": "An older seat setting in this window disagrees with the seat saved in this folder.",
+    "next": [
+      "Open a fresh window and use the latest play command from the person running the table.",
+      "bge start demo"
+    ]
+  },
+  "NOT_YOURS.bad_env_endpoint": {
+    "what": "The table address saved in this window is not valid.",
+    "why": "It does not point to a local table on this computer.",
+    "next": [
+      "Open a fresh window and run the play command from the person running the table.",
+      "bge start demo"
+    ]
+  },
+  "NOT_YOURS.operator_in_seat_shell": {
+    "what": "You cannot host a new table from a window already tied to a seat.",
+    "why": "Hosting needs a clean window that is not connected to another seat.",
+    "next": [
+      "Open a fresh window in a clean folder, then start your table there.",
+      "bge start demo"
+    ]
+  },
+  "NOT_YOURS.no_table_doctor": {
+    "what": "Running a table health check requires an active seat connection.",
+    "why": "",
+    "next": [
+      "bge doctor --game DEMO"
+    ]
+  },
+  "NOT_YOURS.no_table_pilot": {
+    "what": "Auto-play cannot run here because no automated seat is connected.",
+    "why": "Auto-play only runs inside a seat set up for an automated player.",
+    "next": [
+      "Ask the table host to start an automated seat and give you its command.",
+      "bge pilot --help"
+    ]
+  },
+  "NOT_YOURS.pilot_on_principal": {
+    "what": "Auto-play cannot run on this human player's seat.",
+    "why": "This seat is set up for direct play rather than automation.",
+    "next": [
+      "bge play -m {match} -s {seat}"
+    ]
+  },
+  "NOT_YOURS.no_table_turn": {
+    "what": "No automated seat is connected in this window.",
+    "why": "Turn commands only work from a seat assigned to an automated player.",
+    "next": [
+      "Ask the table host to assign an automated seat, or check the command usage.",
+      "bge turn --help"
+    ]
+  },
+  "NOT_YOURS.turn_on_principal": {
+    "what": "Turn commands cannot run on this human player's seat.",
+    "why": "This seat is controlled directly by the player.",
+    "next": [
+      "bge play -m {match} -s {seat}"
+    ]
+  },
+  "NOT_YOURS.wrong_basis_name": {
+    "what": "That decision identifier is not open for this seat right now.",
+    "why": "",
+    "next": [
+      "bge view -m {match} -s {seat} --human"
+    ]
+  },
+  "NOT_YOURS.new_denied_on_operator_grant": {
+    "what": "A player seat cannot create a brand-new match.",
+    "why": "Only the table host can open a new match.",
+    "next": [
+      "bge start demo",
+      "bge operator --help"
+    ]
+  },
+  "NOT_YOURS.channel_not_member": {
+    "what": "Your seat cannot use that chat channel.",
+    "why": "Either the channel does not exist or your seat is not part of it.",
+    "next": [
+      "bge table -m {match} -s {seat} status --human"
+    ]
+  },
+  "NOT_YOURS.takeover_or_revoked": {
+    "what": "This seat is no longer yours to play right now.",
+    "why": "The player took control back, or your permission to act has ended.",
+    "next": [
+      "Stop acting on this seat and ask the table host before taking another turn."
+    ]
+  },
+  "USAGE.view_missing_flags": {
+    "what": "Viewing a seat requires both -m and -s flags.",
+    "why": "",
+    "next": [
+      "bge view --help"
+    ]
+  },
+  "USAGE.shortcut_with_human": {
+    "what": "Expansion and preview shortcuts cannot be combined with --human.",
+    "why": "",
+    "next": [
+      "bge view -m m1 -s A --expand-first",
+      "bge view --help"
+    ]
+  },
+  "USAGE.json_stdin_multiline": {
+    "what": "Piped request input must be formatted on a single line.",
+    "why": "",
+    "next": [
+      "bge view --help"
+    ]
+  },
+  "USAGE.bad_grep_regex": {
+    "what": "That search pattern could not be understood.",
+    "why": "When using --regex, unmatched brackets or special symbols prevent the search from running.",
+    "next": [
+      "bge rule {game}",
+      "bge rule DEMO --grep Finish"
+    ]
+  },
+  "USAGE.table_bad_op": {
+    "what": "That table subcommand is not valid.",
+    "why": "",
+    "next": [
+      "bge table --help"
+    ]
+  },
+  "USAGE.serve_replay_bad_arg": {
+    "what": "Replay serving requires an existing recording file and a local loopback address.",
+    "why": "",
+    "next": [
+      "bge serve --replay --help"
+    ]
+  },
+  "USAGE.operator_invalid_config": {
+    "what": "The game setup could not be started with that configuration.",
+    "why": "Check the scenario, seat list, and variant choices in your setup file, or start a solo sample game with no config file.",
+    "next": [
+      "bge start demo",
+      "bge operator --help"
+    ]
+  },
+  "USAGE.turn_bad_arg": {
+    "what": "That turn subcommand or option is not valid.",
+    "why": "Check the available turn verbs and seat options before trying again.",
+    "next": [
+      "bge turn --help"
+    ]
+  },
+  "USAGE.pilot_no_args": {
+    "what": "Auto-play needs both a match name and a seat name.",
+    "why": "Pass -m and -s for your assigned seat, along with any count or wait options.",
+    "next": [
+      "bge pilot --help"
+    ]
+  },
+  "MISSING_COMMAND_ID.commit_or_new": {
+    "what": "Every write command requires a unique --command-id between 16 and 64 characters.",
+    "why": "",
+    "next": [
+      "bge commit --help"
+    ]
+  },
+  "UNKNOWN_REF.rule_not_found": {
+    "what": "That rule reference was not found in the {game} rulebook.",
+    "why": "Check the section number, or list all rules in the book to find the right entry.",
+    "next": [
+      "bge rule {game}",
+      "bge rule DEMO --grep Finish"
+    ]
+  },
+  "UNKNOWN_REF.rule_ambiguous": {
+    "what": "More than one rule in {game} matches that short reference.",
+    "why": "Use one of the full rule references shown above so BGE opens the exact rule you want.",
+    "next": [
+      "Run bge rule with one of the full references listed above.",
+      "bge rule {game}"
+    ]
+  },
+  "UNKNOWN_REF.why_event_missing": {
+    "what": "That event number was not found in your seat's history.",
+    "why": "You can only ask about events that appear in your visible game log.",
+    "next": [
+      "bge log -m {match} -s {seat} --human"
+    ]
+  },
+  "UNKNOWN_REF.why_ref_missing": {
+    "what": "That rule reference is not recognized in this game.",
+    "why": "Check the rulebook to see the exact reference name.",
+    "next": [
+      "bge rule DEMO 1",
+      "bge rule DEMO"
+    ]
+  },
+  "UNSUPPORTED.unknown_game": {
+    "what": "This installation does not include the game {game}.",
+    "why": "Check the spelling of the game name, or start the built-in sample game.",
+    "next": [
+      "bge start demo",
+      "bge operator --help"
+    ]
+  },
+  "UNSUPPORTED.rule_unknown_game": {
+    "what": "No rulebook is installed for {game}.",
+    "why": "Check the game name, or open the built-in sample rulebook instead.",
+    "next": [
+      "bge rule DEMO 1",
+      "bge rule DEMO"
+    ]
+  },
+  "UNSUPPORTED.doctor_unknown_game": {
+    "what": "The game {game} is not registered in this installation.",
+    "why": "",
+    "next": [
+      "bge doctor --game DEMO --human"
+    ]
+  },
+  "BAD_CURSOR.expand": {
+    "what": "That list page marker is no longer valid for the current choices.",
+    "why": "",
+    "next": [
+      "bge view -m {match} -s {seat} --human"
+    ]
+  },
+  "STALE_BASIS.commit_after_turn_moved": {
+    "what": "That move window has already closed.",
+    "why": "The table moved on before your choice arrived, so refresh the table to see what is open now.",
+    "next": [
+      "bge view -m {match} -s {seat} --human"
+    ]
+  },
+  "ID_REUSE.table_or_commit": {
+    "what": "That --command-id was already used for a different request.",
+    "why": "",
+    "next": [
+      "bge view -m {match} -s {seat} --human"
+    ]
+  },
+  "UNDO_FLOOR.rev_zero": {
+    "what": "You cannot undo back that far.",
+    "why": "That point in the game is earlier than the oldest move this table allows you to undo.",
+    "next": [
+      "bge view -m {match} -s {seat} --human"
+    ]
+  },
+  "EXISTS.match_exists": {
+    "what": "A saved match named {match} already exists in this save folder.",
+    "why": "Pick a new match name to start fresh, or run bge start demo to resume your solo game.",
+    "next": [
+      "bge start demo",
+      "bge operator --help"
+    ]
+  },
+  "LEASE_HELD.principal_active": {
+    "what": "The player is actively using this seat right now, so automation must wait.",
+    "why": "Recent player input pauses automated moves for a short moment.",
+    "next": [
+      "Wait briefly for the player to finish, or ask the table host before acting again."
+    ]
+  },
+  "ORDER_BLOCKED.send_quota_or_order": {
+    "what": "That move or message is blocked by the seat's current limits.",
+    "why": "It either exceeds the message limit for this window or goes against the player's standing instructions.",
+    "next": [
+      "Choose another allowed move, or ask the player to update the seat's instructions."
+    ]
+  },
+  "CONFIRM_REQUIRED.boundary_or_policy": {
+    "what": "Only the player can approve this move; nothing was changed.",
+    "why": "This choice crosses a confirmation boundary or has an irreversible effect.",
+    "next": [
+      "Hand this decision to the player to review and confirm.",
+      "bge turn -m {match} -s {seat} show 1"
+    ]
+  },
+  "OUTCOME_UNKNOWN.lost_write_reply": {
+    "what": "Your move may already be saved, because the confirmation reply did not arrive.",
+    "why": "Sending a different move could apply two changes, so retry only the exact same move.",
+    "next": [
+      "If you are playing interactively, type retry.",
+      "Otherwise, resend the exact same move once without changing anything."
+    ]
+  },
+  "STORE_FAULT.storage_unavailable": {
+    "what": "The table could not open or save its game file.",
+    "why": "The save folder may be out of space, locked by another window, or missing write permission.",
+    "next": [
+      "Ask whoever manages this computer (or the table host) to check free space and folder permissions on the save folder, then restart the table and report which match could not be saved."
+    ]
+  },
+  "PROVIDER_FAULT.provider_error": {
+    "what": "The game rules module hit an unexpected error and could not complete this request.",
+    "why": "",
+    "next": [
+      "Stop and report the command, game name, and match step to a developer."
+    ]
+  },
+  "NO_RULES.turn_alias": {
+    "what": "That short rule label is not in this seat's current rule list.",
+    "why": "Refresh the full turn summary to see the current rule labels.",
+    "next": [
+      "bge turn -m {match} -s {seat} --full"
+    ]
+  },
+  "NO_OPTION.turn_missing_number": {
+    "what": "There is no move with that option number right now.",
+    "why": "Check the current list of numbered moves before choosing.",
+    "next": [
+      "bge turn -m {match} -s {seat} --wait 0"
+    ]
+  },
+  "SHOW_REQUIRED.turn_session": {
+    "what": "Preview the move before committing it; nothing was changed.",
+    "why": "Each automated move must be inspected first.",
+    "next": [
+      "bge turn -m {match} -s {seat} show 1"
+    ]
+  },
+  "OPTION_TOO_LARGE.turn_options": {
+    "what": "That move list is too large to expand in one step; nothing was changed.",
+    "why": "Narrow the search or refresh the top-level choices first.",
+    "next": [
+      "bge turn -m {match} -s {seat} --wait 0"
+    ]
+  },
+  "STATE_UNREADABLE.turn_memory": {
+    "what": "This seat's saved turn notes file could not be read or saved.",
+    "why": "The local notes file may be damaged or locked, so automated play cannot safely continue.",
+    "next": [
+      "Stop and ask the table host to inspect or reset the seat's notes file, and tell them which match and seat failed."
+    ]
+  },
+  "TERMINAL.turn_game_over": {
+    "what": "The game is over.",
+    "why": "No further moves remain for seat {seat}.",
+    "next": [
+      "Stop running turn commands and let the table host close the table."
+    ]
+  },
+  "WAIT.turn_no_decision": {
+    "what": "There is no move for seat {seat} yet.",
+    "why": "Another seat is still deciding.",
+    "next": [
+      "bge turn -m {match} -s {seat} --wait 0"
+    ]
+  },
+  "PILOT.limit_confirmed": {
+    "what": "Auto-play paused after reaching its move limit.",
+    "why": "The requested number of forced moves has been confirmed.",
+    "next": [
+      "bge pilot -m {match} -s {seat} --human"
+    ]
+  },
+  "PILOT.terminal": {
+    "what": "Auto-play stopped because the game is over.",
+    "why": "No further moves remain.",
+    "next": [
+      "Stop running auto-play and review the final result."
+    ]
+  },
+  "PILOT.uncertified_or_waiting": {
+    "what": "Auto-play paused and handed control back.",
+    "why": "Either a real decision is waiting, another seat is acting, or this game requires manual review.",
+    "next": [
+      "bge turn -m {match} -s {seat} --wait 0",
+      "bge play -m {match} -s {seat}"
+    ]
+  },
+  "WAIT.view_waiting_on_other": {
+    "what": "It is another seat's turn right now.",
+    "why": "There are no open moves for seat {seat} until the other seat finishes.",
+    "next": [
+      "bge wait -m {match} -s {seat} --timeout 15000 --human"
+    ]
+  },
+  "WAIT.timeout": {
+    "what": "No new move arrived before the wait timer ran out.",
+    "why": "The table is still waiting on another seat.",
+    "next": [
+      "bge view -m {match} -s {seat} --human"
+    ]
+  },
+  "EMPTY.log_page": {
+    "what": "You are already caught up with the game log.",
+    "why": "No newer events have happened after that point.",
+    "next": [
+      "bge log -m {match} -s {seat} --after 0 --human"
+    ]
+  },
+  "EMPTY.rule_grep": {
+    "what": "No rules in {game} matched that search.",
+    "why": "Try a simpler word, or list all rules in the book.",
+    "next": [
+      "bge rule {game}",
+      "bge rule DEMO --grep Finish"
+    ]
+  },
+  "TERMINAL.view_game_over": {
+    "what": "The game is over.",
+    "why": "The final board is saved, and you can read the full history or undo if an undo option is listed.",
+    "next": [
+      "bge log -m {match} -s {seat} --after 0 --human"
+    ]
+  },
+  "OPERATOR.unknown_command": {
+    "what": "That table console command is not recognized.",
+    "why": "Only status and stop are available while a table is running.",
+    "next": [
+      "Type status to check the seats, or type stop to save and close the table."
+    ]
+  },
+  "PLAY.invalid_choice_input": {
+    "what": "That input is not one of the choices shown.",
+    "why": "Enter a listed option number, y or n when asked to confirm, or a command letter from the prompt line.",
+    "next": [
+      "Enter ? to see every play command, then choose a listed number."
+    ]
+  },
+  "INVALID_CONFIG.demo": {
+    "what": "The sample game could not start with that setup.",
+    "why": "DEMO uses the single scenario, seat A, and no extra variants.",
+    "next": [
+      "bge start demo"
+    ]
+  },
+  "ILLEGAL_PREFIX.demo": {
+    "what": "DEMO has no deeper choice steps beyond the top level.",
+    "why": "",
+    "next": [
+      "bge view -m {match} -s {seat} --human"
+    ]
+  },
+  "ILLEGAL_ACTION.demo": {
+    "what": "Only the finish move is legal in DEMO.",
+    "why": "",
+    "next": [
+      "bge view -m {match} -s {seat} --human"
+    ]
+  }
+}

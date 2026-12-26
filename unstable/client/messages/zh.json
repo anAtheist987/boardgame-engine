@@ -1,0 +1,558 @@
+{
+  "USAGE.no_args": {
+    "what": "BGE 可以在这里直接开桌玩桌游，也能随时查阅规则书。",
+    "why": "",
+    "next": [
+      "bge start demo",
+      "bge rule demo --human",
+      "bge rule demo 1 --human"
+    ]
+  },
+  "HELP.top_level": {
+    "what": "在这个窗口里就能直接开桌玩桌游，也能翻看已安装的规则书。",
+    "why": "输入 bge start demo 不用任何设置就能开一局单步试玩，中途停下后再输一次就能接着玩；查规则不用开桌，直接运行 bge rule GAME 就行。",
+    "next": [
+      "bge start demo",
+      "bge rule demo"
+    ]
+  },
+  "USAGE.unknown_command": {
+    "what": "没认出这条指令。",
+    "why": "请看看 bge 后面的词有没有拼错，或者直接输入 bge 看看常用的三条指令。",
+    "next": [
+      "bge"
+    ]
+  },
+  "NOT_YOURS.no_table_view": {
+    "what": "这里还没有连上任何牌桌。",
+    "why": "可以先输入 bge start demo 在当前窗口开一局试玩，或直接输入 bge 看看能做什么。",
+    "next": [
+      "bge start demo",
+      "bge"
+    ]
+  },
+  "NOT_YOURS.no_table_rule": {
+    "what": "当前位置还没有连上牌桌，无法打开该桌绑定的规则书。",
+    "why": "如果只是翻看公开规则书，不用先开桌，直接运行 bge rule GAME REF 查条目或 bge rule {game} 看目录；若要读牌桌绑定的规则，请先开一桌。",
+    "next": [
+      "bge rule {game}",
+      "bge start demo"
+    ]
+  },
+  "NOT_YOURS.no_table_play": {
+    "what": "这里还没有可入座游玩的牌桌。",
+    "why": "想在当前窗口单人开局或续玩，直接输入 bge start demo；如果是加入别人开的桌，请使用桌主发给您的进桌指令。",
+    "next": [
+      "bge start demo"
+    ]
+  },
+  "USAGE.operator_no_args": {
+    "what": "开设多人或托管牌桌时，需要填齐存档位置、对局名、游戏名和至少一个席位。",
+    "why": "如果只是想在当前窗口单人试玩，不用记这些参数，直接运行 bge start demo 就行。",
+    "next": [
+      "bge start demo",
+      "bge operator --help"
+    ]
+  },
+  "USAGE.play_no_args": {
+    "what": "加入别人开设的牌桌，需要同时写明对局名和您的席位名。",
+    "why": "如果想在当前窗口直接单人试玩或续玩，不需要填这些参数，输入 bge start demo 即可。",
+    "next": [
+      "bge start demo",
+      "bge play --help"
+    ]
+  },
+  "INTERNAL.table_stopped": {
+    "what": "牌桌已经停了，这个窗口连不上了。",
+    "why": "您已经落定的每一步都保存好了：单人牌桌再输入一次 bge start demo 就能续玩；多人牌桌请让桌主重新开桌。",
+    "next": [
+      "bge start demo"
+    ]
+  },
+  "NOT_YOURS.wrong_directory": {
+    "what": "当前文件夹里没有连上的席位。",
+    "why": "单人试玩不用换文件夹，直接再输入 bge start demo 就能开局或续上；加入多人牌桌时，请用桌主发来的最新进桌指令。",
+    "next": [
+      "bge start demo"
+    ]
+  },
+  "NOT_YOURS.wrong_match_or_seat": {
+    "what": "这张牌桌认不出对局 {match} 里的 {seat} 席位。",
+    "why": "您输入的对局名或席位名，和当前窗口绑定的席位对不上。",
+    "next": [
+      "请核对桌主发给您的对局名和席位名。",
+      "bge start demo"
+    ]
+  },
+  "NOT_YOURS.no_table_view_human": {
+    "what": "这里还没有打开任何牌桌。",
+    "why": "输入 bge start demo 可在本窗口开局或续玩；如果只想看规则，直接运行 bge rule demo 就行。",
+    "next": [
+      "bge start demo",
+      "bge rule demo"
+    ]
+  },
+  "RULES_PINNED.rule_missing_ledger": {
+    "what": "{game} 的规则书打不开，当前安装缺少必要文件。",
+    "why": "这份安装目录里缺了 {game} 的规则书或配套裁定文件，无法在当前窗口自行修好。",
+    "next": [
+      "请联系帮您安装 BGE 的人或桌主重新补齐 {game} 的规则书与裁定文件，并告诉他们是哪款游戏的规则打不开。",
+      "bge rule demo"
+    ]
+  },
+  "WAIT.play_waiting": {
+    "what": "现在轮到邻座行动，请稍等片刻。",
+    "why": "对方落定之前，您这边暂时没有需要决定的步骤。",
+    "next": [
+      "输入 w 1000 等待 1 秒查看更新，或输入 v 立即刷新。",
+      "也可以输入 l 查看对局记录，或输入 q 暂时离开牌桌。"
+    ]
+  },
+  "TERMINAL.play_game_over": {
+    "what": "本局结束了，最终局面已经保存。",
+    "why": "场上没有后续行动了；如果上方列出了撤销项，您仍然可以退回上一步。",
+    "next": [
+      "输入 q 离开牌桌，或按上方提示输入 1 撤销上一步。",
+      "也可以输入 l 查看整局记录。"
+    ]
+  },
+  "NOT_YOURS.conflicting_endpoint": {
+    "what": "这个窗口同时指着两张不同的牌桌，分不清该进哪一个席位。",
+    "why": "窗口里留着旧的牌桌设置，和当前文件夹里的席位对不上。",
+    "next": [
+      "请新开一个干净窗口，再运行桌主给您的最新进桌指令。",
+      "bge start demo"
+    ]
+  },
+  "NOT_YOURS.bad_env_endpoint": {
+    "what": "这个窗口里保存的牌桌地址不对。",
+    "why": "它没有指向这台电脑上正在运行的牌桌。",
+    "next": [
+      "请新开一个干净窗口，再运行桌主给您的进桌指令。",
+      "bge start demo"
+    ]
+  },
+  "NOT_YOURS.operator_in_seat_shell": {
+    "what": "这个窗口已经绑着一个席位，不能在这里开新桌。",
+    "why": "开桌需要在一个干净的窗口里进行，不能混用玩家席位窗口。",
+    "next": [
+      "请新开一个干净窗口并切到空闲文件夹，再启动牌桌。",
+      "bge start demo"
+    ]
+  },
+  "NOT_YOURS.no_table_doctor": {
+    "what": "执行牌桌自检需要先连上一个有效席位。",
+    "why": "",
+    "next": [
+      "bge doctor --game DEMO"
+    ]
+  },
+  "NOT_YOURS.no_table_pilot": {
+    "what": "这里没有连上托管席位，自动推进无法运行。",
+    "why": "自动推进只能在专门分配给托管程序的席位里使用。",
+    "next": [
+      "请让桌主开启托管席位并发送对应指令。",
+      "bge pilot --help"
+    ]
+  },
+  "NOT_YOURS.pilot_on_principal": {
+    "what": "这个玩家席位不能运行自动推进。",
+    "why": "当前席位归玩家本人直接操作，未开启自动托管。",
+    "next": [
+      "bge play -m {match} -s {seat}"
+    ]
+  },
+  "NOT_YOURS.no_table_turn": {
+    "what": "当前窗口没有连上托管席位。",
+    "why": "托管行动指令只能在桌主分配的托管席位里执行。",
+    "next": [
+      "请让桌主分配托管席位，或先查看用法说明。",
+      "bge turn --help"
+    ]
+  },
+  "NOT_YOURS.turn_on_principal": {
+    "what": "这个玩家席位不能运行托管行动指令。",
+    "why": "当前席位由玩家亲自操作。",
+    "next": [
+      "bge play -m {match} -s {seat}"
+    ]
+  },
+  "NOT_YOURS.wrong_basis_name": {
+    "what": "该决策编号当前不在这个席位的开放列表里。",
+    "why": "",
+    "next": [
+      "bge view -m {match} -s {seat} --human"
+    ]
+  },
+  "NOT_YOURS.new_denied_on_operator_grant": {
+    "what": "玩家席位不能直接新建对局。",
+    "why": "只有桌主可以开设新的对局。",
+    "next": [
+      "bge start demo",
+      "bge operator --help"
+    ]
+  },
+  "NOT_YOURS.channel_not_member": {
+    "what": "您的席位不能在这个频道发消息或收消息。",
+    "why": "该频道可能不存在，或者您的席位不在频道成员里。",
+    "next": [
+      "bge table -m {match} -s {seat} status --human"
+    ]
+  },
+  "NOT_YOURS.takeover_or_revoked": {
+    "what": "这个席位现在不归您操作了。",
+    "why": "玩家已经接管席位，或者本次授权已经到期。",
+    "next": [
+      "请立刻停手，不要继续提交行动，先向桌主确认是否重新授权。"
+    ]
+  },
+  "USAGE.view_missing_flags": {
+    "what": "查看席位局面时必须同时提供 -m 和 -s 参数。",
+    "why": "",
+    "next": [
+      "bge view --help"
+    ]
+  },
+  "USAGE.shortcut_with_human": {
+    "what": "快捷展开和快捷预演参数不能与 --human 同时使用。",
+    "why": "",
+    "next": [
+      "bge view -m m1 -s A --expand-first",
+      "bge view --help"
+    ]
+  },
+  "USAGE.json_stdin_multiline": {
+    "what": "通过管道传入的请求内容必须压缩在同一行内。",
+    "why": "",
+    "next": [
+      "bge view --help"
+    ]
+  },
+  "USAGE.bad_grep_regex": {
+    "what": "这条检索表达式格式不对，没法搜索。",
+    "why": "加上 --regex 时，括号不成对或特殊符号写错会导致搜索失败。",
+    "next": [
+      "bge rule {game}",
+      "bge rule DEMO --grep Finish"
+    ]
+  },
+  "USAGE.table_bad_op": {
+    "what": "这条牌桌管理子指令不被支持。",
+    "why": "",
+    "next": [
+      "bge table --help"
+    ]
+  },
+  "USAGE.serve_replay_bad_arg": {
+    "what": "回放服务需要一个已存在的录像文件以及本机回环地址。",
+    "why": "",
+    "next": [
+      "bge serve --replay --help"
+    ]
+  },
+  "USAGE.operator_invalid_config": {
+    "what": "这份开局配置有误，牌桌没能启动。",
+    "why": "请核对配置文件里的剧本、席位列表和变体设置；如果只想单人试玩，直接运行 bge start demo 即可。",
+    "next": [
+      "bge start demo",
+      "bge operator --help"
+    ]
+  },
+  "USAGE.turn_bad_arg": {
+    "what": "这条托管行动指令的写法或参数不对。",
+    "why": "请先对照可用动词和席位参数，再重新输入。",
+    "next": [
+      "bge turn --help"
+    ]
+  },
+  "USAGE.pilot_no_args": {
+    "what": "运行自动推进需要同时指明对局名和席位名。",
+    "why": "请补上对应的 -m 和 -s 参数，再按需要加上步数或等待时间。",
+    "next": [
+      "bge pilot --help"
+    ]
+  },
+  "MISSING_COMMAND_ID.commit_or_new": {
+    "what": "所有写入类指令都必须附带一个 16 到 64 字符的唯一 --command-id。",
+    "why": "",
+    "next": [
+      "bge commit --help"
+    ]
+  },
+  "UNKNOWN_REF.rule_not_found": {
+    "what": "在 {game} 规则书里没找到这条规则编号。",
+    "why": "请核对编号是否写错，或者先翻开目录找找对应条目。",
+    "next": [
+      "bge rule {game}",
+      "bge rule DEMO --grep Finish"
+    ]
+  },
+  "UNKNOWN_REF.rule_ambiguous": {
+    "what": "{game} 里有多条规则都符合这个简称。",
+    "why": "请改用上方列出的完整规则编号，好让 BGE 准确打开您要看的那一条。",
+    "next": [
+      "请从上方列出的完整编号里选一条，重新用 bge rule 查询。",
+      "bge rule {game}"
+    ]
+  },
+  "UNKNOWN_REF.why_event_missing": {
+    "what": "您的席位记录里找不到这个事件编号。",
+    "why": "只能查询当前席位可见的历史事件。",
+    "next": [
+      "bge log -m {match} -s {seat} --human"
+    ]
+  },
+  "UNKNOWN_REF.why_ref_missing": {
+    "what": "这款游戏的规则书里没有这条规则编号。",
+    "why": "可以先查一下规则目录，核对准确的规则编号。",
+    "next": [
+      "bge rule DEMO 1",
+      "bge rule DEMO"
+    ]
+  },
+  "UNSUPPORTED.unknown_game": {
+    "what": "当前安装里没有 {game} 这款游戏。",
+    "why": "请检查游戏名是否拼错，或者先试玩内置的示例对局。",
+    "next": [
+      "bge start demo",
+      "bge operator --help"
+    ]
+  },
+  "UNSUPPORTED.rule_unknown_game": {
+    "what": "当前没有安装 {game} 的规则书。",
+    "why": "请核对游戏名，或者先打开内置的示例规则书看看。",
+    "next": [
+      "bge rule DEMO 1",
+      "bge rule DEMO"
+    ]
+  },
+  "UNSUPPORTED.doctor_unknown_game": {
+    "what": "当前安装中未注册游戏 {game}。",
+    "why": "",
+    "next": [
+      "bge doctor --game DEMO --human"
+    ]
+  },
+  "BAD_CURSOR.expand": {
+    "what": "该分页标记对当前可选列表已失效。",
+    "why": "",
+    "next": [
+      "bge view -m {match} -s {seat} --human"
+    ]
+  },
+  "STALE_BASIS.commit_after_turn_moved": {
+    "what": "这个行动窗口已经关闭了。",
+    "why": "在您提交之前牌桌局面已经往前推进，请刷新看看现在轮到哪些选项。",
+    "next": [
+      "bge view -m {match} -s {seat} --human"
+    ]
+  },
+  "ID_REUSE.table_or_commit": {
+    "what": "这个 --command-id 已经被另一条不同的请求用过了。",
+    "why": "",
+    "next": [
+      "bge view -m {match} -s {seat} --human"
+    ]
+  },
+  "UNDO_FLOOR.rev_zero": {
+    "what": "没法撤销到那么早之前。",
+    "why": "您指定的节点超出了这张牌桌允许悔棋的最早位置。",
+    "next": [
+      "bge view -m {match} -s {seat} --human"
+    ]
+  },
+  "EXISTS.match_exists": {
+    "what": "这个存档文件夹里已经有叫 {match} 的对局了。",
+    "why": "开新局请换一个对局名；如果是想接着玩单人试玩，直接运行 bge start demo 就行。",
+    "next": [
+      "bge start demo",
+      "bge operator --help"
+    ]
+  },
+  "LEASE_HELD.principal_active": {
+    "what": "玩家正在亲自操作这个席位，托管程序需要稍等。",
+    "why": "玩家刚有输入，自动行动会短暂暂停让位。",
+    "next": [
+      "请稍等片刻让玩家操作完，或先向桌主确认后再继续。"
+    ]
+  },
+  "ORDER_BLOCKED.send_quota_or_order": {
+    "what": "这一步行动或发言被席位规则挡住了。",
+    "why": "可能超出了本轮的发言次数上限，或者与玩家的常设指令冲突。",
+    "next": [
+      "请改选其他允许的行动，或请玩家调整常设指令。"
+    ]
+  },
+  "CONFIRM_REQUIRED.boundary_or_policy": {
+    "what": "这一步必须由玩家亲自确认，刚才未写入。",
+    "why": "该选择触及确认边界或不可撤销，托管程序不能代为落定。",
+    "next": [
+      "请交由玩家核对预演结果后再决定。",
+      "bge turn -m {match} -s {seat} show 1"
+    ]
+  },
+  "OUTCOME_UNKNOWN.lost_write_reply": {
+    "what": "没收到确认回执，刚才那一步可能已经保存，也可能没有。",
+    "why": "这时改走别的步可能造成重复落定，所以只能原样重试刚才那一步。",
+    "next": [
+      "如果您正在牌桌交互界面里，请输入 retry 重试。",
+      "否则请不要改动任何内容，把刚才完全相同的指令重发一次。"
+    ]
+  },
+  "STORE_FAULT.storage_unavailable": {
+    "what": "牌桌打不开或存不进对局文件。",
+    "why": "存档文件夹可能空间满了、正被另一个窗口占用，或缺少写入权限。",
+    "next": [
+      "请联系管理这台电脑的人或桌主检查存档目录的剩余空间与读写权限，告知他们是哪场对局存盘失败，处理后再重新开桌。"
+    ]
+  },
+  "PROVIDER_FAULT.provider_error": {
+    "what": "游戏规则模块出现意外异常，未能完成此次请求。",
+    "why": "",
+    "next": [
+      "请暂停操作，把刚才运行的指令、游戏名和当前局势节点报给开发者排查。"
+    ]
+  },
+  "NO_RULES.turn_alias": {
+    "what": "这个席位当前的规则清单里没有这条简称。",
+    "why": "先刷一遍完整摘要，看看现在有哪些规则简称可用。",
+    "next": [
+      "bge turn -m {match} -s {seat} --full"
+    ]
+  },
+  "NO_OPTION.turn_missing_number": {
+    "what": "现在没有对应这个编号的可选行动。",
+    "why": "请先刷新当前编号列表，再从中挑选。",
+    "next": [
+      "bge turn -m {match} -s {seat} --wait 0"
+    ]
+  },
+  "SHOW_REQUIRED.turn_session": {
+    "what": "落定前必须先预演这一步，刚才未写入。",
+    "why": "托管行动每次提交前都需要先查看预演结果。",
+    "next": [
+      "bge turn -m {match} -s {seat} show 1"
+    ]
+  },
+  "OPTION_TOO_LARGE.turn_options": {
+    "what": "这一步的可选分支太多，单次展不开，刚才未写入。",
+    "why": "请先缩小检索范围，或回到顶层重新查看选项。",
+    "next": [
+      "bge turn -m {match} -s {seat} --wait 0"
+    ]
+  },
+  "STATE_UNREADABLE.turn_memory": {
+    "what": "这个席位的本地笔记文件读不出来，也写不进去。",
+    "why": "本地记录文件可能已损坏或被锁定，托管程序不能继续冒险落子。",
+    "next": [
+      "请立刻停手并联系桌主检查或重置该席位的记录文件，同时告知是哪场对局和哪个席位出了问题。"
+    ]
+  },
+  "TERMINAL.turn_game_over": {
+    "what": "本局已经结束了。",
+    "why": "{seat} 席位不再有后续行动。",
+    "next": [
+      "请停止调用托管指令，交由桌主收桌即可。"
+    ]
+  },
+  "WAIT.turn_no_decision": {
+    "what": "现在还没轮到 {seat} 席位做决定。",
+    "why": "邻座还在思考或行动中。",
+    "next": [
+      "bge turn -m {match} -s {seat} --wait 0"
+    ]
+  },
+  "PILOT.limit_confirmed": {
+    "what": "自动推进已达到设定的步数上限，现已暂停。",
+    "why": "指定数量的必选步骤均已确认落定。",
+    "next": [
+      "bge pilot -m {match} -s {seat} --human"
+    ]
+  },
+  "PILOT.terminal": {
+    "what": "本局结束了，自动推进随之停止。",
+    "why": "场上已无后续行动。",
+    "next": [
+      "无需再运行自动推进，可以直接查看终局结果。"
+    ]
+  },
+  "PILOT.uncertified_or_waiting": {
+    "what": "自动推进已暂停，并把控制权交回。",
+    "why": "现在要么需要人工做决定、要么在等邻座，或者这款游戏需要人工复核。",
+    "next": [
+      "bge turn -m {match} -s {seat} --wait 0",
+      "bge play -m {match} -s {seat}"
+    ]
+  },
+  "WAIT.view_waiting_on_other": {
+    "what": "现在轮到邻座行动。",
+    "why": "对方落定之前，{seat} 席位暂时没有可走的步。",
+    "next": [
+      "bge wait -m {match} -s {seat} --timeout 15000 --human"
+    ]
+  },
+  "WAIT.timeout": {
+    "what": "等待时间到了，牌桌还没传回新动静。",
+    "why": "目前仍在等邻座完成行动。",
+    "next": [
+      "bge view -m {match} -s {seat} --human"
+    ]
+  },
+  "EMPTY.log_page": {
+    "what": "您已经看到最新的对局记录了。",
+    "why": "那个节点之后还没有新事件发生。",
+    "next": [
+      "bge log -m {match} -s {seat} --after 0 --human"
+    ]
+  },
+  "EMPTY.rule_grep": {
+    "what": "在 {game} 规则书里没搜到匹配的内容。",
+    "why": "可以换个更简短的关键词再搜，或者直接翻开整本目录。",
+    "next": [
+      "bge rule {game}",
+      "bge rule DEMO --grep Finish"
+    ]
+  },
+  "TERMINAL.view_game_over": {
+    "what": "本局结束了。",
+    "why": "最终局面已经保存，您可以回看整局记录，或在上方有撤销选项时悔回上一步。",
+    "next": [
+      "bge log -m {match} -s {seat} --after 0 --human"
+    ]
+  },
+  "OPERATOR.unknown_command": {
+    "what": "牌桌控制台没认出这条指令。",
+    "why": "牌桌运行期间只支持输入 status 查看状态，或输入 stop 保存并收桌。",
+    "next": [
+      "输入 status 查看各席位状态，或输入 stop 保存并结束本场牌桌。"
+    ]
+  },
+  "PLAY.invalid_choice_input": {
+    "what": "刚才输入的内容不在当前可选项里。",
+    "why": "请输入列表里显示的编号，确认时输入 y 或 n，或按提示栏输入对应字母。",
+    "next": [
+      "输入 ? 查看所有牌桌操作，然后选一个列表里的编号。"
+    ]
+  },
+  "INVALID_CONFIG.demo": {
+    "what": "这份开局设置不适用于示例对局，没能开桌。",
+    "why": "示例对局 DEMO 固定使用 single 剧本、A 席位，且不带额外变体。",
+    "next": [
+      "bge start demo"
+    ]
+  },
+  "ILLEGAL_PREFIX.demo": {
+    "what": "示例对局 DEMO 只有顶层一步，没有更深层的选择分支。",
+    "why": "",
+    "next": [
+      "bge view -m {match} -s {seat} --human"
+    ]
+  },
+  "ILLEGAL_ACTION.demo": {
+    "what": "示例对局 DEMO 只允许执行结束行动。",
+    "why": "",
+    "next": [
+      "bge view -m {match} -s {seat} --human"
+    ]
+  }
+}

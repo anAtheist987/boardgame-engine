@@ -1,0 +1,10 @@
+# build output
+/bin/
+*.exe
+*.test
+*.out
+
+# local state
+.env*
+*.local
+.bge/

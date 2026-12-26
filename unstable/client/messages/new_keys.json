@@ -1,0 +1,800 @@
+{
+  "lines": {
+    "LANG.switch": {
+      "en": "中文：bge lang zh",
+      "zh": "English: bge lang en"
+    },
+    "LANG.current": {
+      "en": "Your display language is English.",
+      "zh": "当前显示语言是中文。"
+    },
+    "LANG.saved": {
+      "en": "Saved. English is now your display language.",
+      "zh": "已将中文设为默认显示语言。"
+    },
+    "LANG.choices": {
+      "en": "Run bge lang zh for Chinese, or bge lang en for English.",
+      "zh": "运行 bge lang en 可切回英文，运行 bge lang zh 可切换中文。"
+    },
+    "LANG.bad": {
+      "en": "That language isn't supported yet.",
+      "zh": "暂不支持这种语言。"
+    },
+    "LANG.failed": {
+      "en": "Couldn't save your language choice. Check that your home folder is writable.",
+      "zh": "语言设置没存上，请检查主目录是否可以写入。"
+    },
+    "LANG.override": {
+      "en": "Use --lang or BGE_LANG to override this setting temporarily.",
+      "zh": "用 --lang 参数或 BGE_LANG 环境变量可临时覆盖这项设置。"
+    },
+    "LANG.book": {
+      "en": "This rule appears in English in the original rulebook.",
+      "zh": "本条规则目前为英文规则书原文。"
+    },
+    "PLAY.control_chars": {
+      "en": "Enter one command per line without invisible control characters.",
+      "zh": "请每行输入一条普通指令，不要带不可见的控制字符。"
+    },
+    "PLAY.pending": {
+      "en": "Finish checking your last move first — type retry, or q to leave.",
+      "zh": "上一步还没确认结果，请先输入 retry 核实，或输入 q 离开。"
+    },
+    "PLAY.unavailable": {
+      "en": "That option isn't available right now.",
+      "zh": "现在没法执行这项操作。"
+    },
+    "PLAY.choose": {
+      "en": "Enter a number from the list, or type ? for help.",
+      "zh": "请输入列表里的编号，或输入 ? 查看帮助。"
+    },
+    "PLAY.inspect_kind": {
+      "en": "Enter i alone, or i followed by one exact entity kind.",
+      "zh": "请输入 i 查看己方棋子，或在 i 后加上具体的棋子类型。"
+    },
+    "PLAY.empty": {
+      "en": "No matching entries in this view.",
+      "zh": "当前局面上没有这类棋子。"
+    },
+    "PLAY.wait_range": {
+      "en": "Type w followed by a wait time from 1 to 60000 ms.",
+      "zh": "请在 w 后输入 1 到 60000 之间的毫秒数。"
+    },
+    "PLAY.waiting": {
+      "en": "Waiting up to {ms} ms...",
+      "zh": "正在等待更新，最多等 {ms} 毫秒……"
+    },
+    "PLAY.log": {
+      "en": "Type l for the next log page, or l followed by a number (0 for the start).",
+      "zh": "输入 l 看下一页记录，或在后面加编号（输 l 0 从头看）。"
+    },
+    "PLAY.why": {
+      "en": "Type why followed by an event number (1 or higher).",
+      "zh": "请在 why 后输入 1 或更大的记录编号。"
+    },
+    "PLAY.timeout": {
+      "en": "No update arrived before the timeout. Refreshing the board.",
+      "zh": "等了一会儿还没有新动静，正在刷新局面。"
+    },
+    "PLAY.inspect_option": {
+      "en": "Type d with a choice number while picking a move, before previewing it.",
+      "zh": "选行动时、还没进预演前，才能用 d 加编号查看选项详情。"
+    },
+    "PLAY.details": {
+      "en": "Type d for full details, or d followed by a choice number from the list.",
+      "zh": "输入 d 看全部详情，或输入 d 加列表里的编号看单项详情。"
+    },
+    "PLAY.last_page": {
+      "en": "You're already on the last page.",
+      "zh": "已经是最后一页了。"
+    },
+    "PLAY.integer": {
+      "en": "Enter an integer from {min} to {max}, step {step}.",
+      "zh": "请输入 {min} 到 {max} 之间的整数，每次递增 {step}。"
+    },
+    "PLAY.subset": {
+      "en": "Select {min}..{max} distinct option numbers, separated by spaces or commas.",
+      "zh": "请选 {min} 到 {max} 个不重复的编号，用空格或英文逗号隔开。"
+    },
+    "PLAY.none": {
+      "en": "Enter none to pick nothing.",
+      "zh": "一项都不选请输入 none。"
+    },
+    "PLAY.privacy": {
+      "en": "Warning: privacy is uncertified here. Use only for solo tests or cooperative demos.",
+      "zh": "提醒：这款游戏尚未完成暗牌隐私验证，目前仅适合单人测试或合作体验。"
+    },
+    "RULE.label": {
+      "en": "Rule     {ref}",
+      "zh": "规则     {ref}"
+    },
+    "RULE.results": {
+      "en": "Matching rules",
+      "zh": "匹配的规则"
+    },
+    "RULE.search_original": {
+      "en": "Try a simpler word, or list all rules in the book.",
+      "zh": "试试规则原文里的词，或先看目录。"
+    },
+    "RULE.contents_title": {
+      "en": "Rules",
+      "zh": "规则目录"
+    },
+    "RULE.seat_list": {
+      "en": "The next command lists up to ten entries in this table's rulebook.",
+      "zh": "下面的命令会列出本桌规则书里最多十个条目。"
+    },
+    "RULE.seat_finish": {
+      "en": "The next command searches this table's rulebook for the English word Finish.",
+      "zh": "下面的命令会在本桌规则书里搜索英文原词 Finish。"
+    },
+    "HELP.usage": {
+      "en": "Usage",
+      "zh": "用法"
+    },
+    "HELP.commands": {
+      "en": "Other commands",
+      "zh": "其他指令"
+    },
+    "HELP.start": {
+      "en": "Start or resume a solo game here. Type q to leave — only confirmed moves are saved.",
+      "zh": "在这里开局或续玩单人对局；输入 q 随时离开，只保存已确认落定的行动。"
+    },
+    "HELP.rules": {
+      "en": "Read any installed rulebook without opening a table. Seated players always read their table's edition.",
+      "zh": "不用开桌就能翻看已安装的规则书；入座后会自动使用该牌桌指定的规则版本。"
+    },
+    "HELP.explain": {
+      "en": "Available public descriptions depend on the installed game.",
+      "zh": "可查到的公开说明取决于已安装的游戏。"
+    },
+    "HELP.seats": {
+      "en": "Host a table in one window and play in another.",
+      "zh": "在一个窗口开桌，在另一个窗口入座。"
+    },
+    "HELP.setup": {
+      "en": "Keep the save folder private and outside Git. Assign each seat once, and pass a full path to --launcher.",
+      "zh": "存档请放在 Git 仓库外的私人文件夹。每个席位只分配一次，--launcher 请填完整路径。"
+    },
+    "HELP.operator": {
+      "en": "Keep this window open and paste the play command into a fresh window. Type status to check seats, or stop to save and close.",
+      "zh": "开桌期间请别关这个窗口，把显示的进桌指令复制到新窗口运行。输 status 看席位，输 stop 保存并收桌。"
+    },
+    "HELP.delegation": {
+      "en": "Automated seats act within the limits you set. Closing the table restores your prior settings.",
+      "zh": "托管席位只能在您设定的范围内自行行动，收桌后会恢复原先的授权设置。"
+    },
+    "HELP.host": {
+      "en": "Use a private save folder outside Git and a local pipe or socket. Press Ctrl+C to stop; starting the host opens no seats.",
+      "zh": "存档请放在 Git 仓库外的私人文件夹，搭配本机管道或套接字运行。按 Ctrl+C 停止；仅启动服务不会分配席位。"
+    },
+    "HELP.replay": {
+      "en": "Serve a saved replay locally until you press Ctrl+C. Open /, /fixture, or /frames/0.",
+      "zh": "在本机回放一份对局录像，按 Ctrl+C 停止。可在浏览器打开 /、/fixture 或 /frames/0。"
+    },
+    "HELP.pilot": {
+      "en": "Auto-play needs an automated seat. Set --count to limit moves and --wait-ms for the wait time. Press Ctrl+C to stop.",
+      "zh": "自动推进需要在托管席位里运行。用 --count 限制步数，用 --wait-ms 设置等待毫秒数，按 Ctrl+C 停止。"
+    },
+    "HELP.turn": {
+      "en": "Handle one decision at a time on an automated seat. Add --full to show the full visible board and rule references.",
+      "zh": "在托管席位里每次处理一步决策；加上 --full 可重新显示完整的可见局面与规则编号。"
+    },
+    "HELP.turn_actions": {
+      "en": "Use show to preview, do to play, more for extra choices, and report to read the summary and notes.",
+      "zh": "用 show 预演，do 落定，more 展开更多选项，report 查看摘要与笔记。"
+    },
+    "HELP.shortcuts": {
+      "en": "--expand-first and --preview-first output JSON only (not --human). Check each step's result.",
+      "zh": "--expand-first 和 --preview-first 只返回 JSON，不能和 --human 同用，请一步步核对结果。"
+    },
+    "HELP.scripts": {
+      "en": "For scripts, pass --json-stdin with one UTF-8 JSON object per line (up to 1 MiB). If both BGE_ENDPOINT and .bge-seat exist, they must match.",
+      "zh": "脚本调用请用 --json-stdin，每行传一个 UTF-8 JSON 对象（不超过 1 MiB）。若同时存在 BGE_ENDPOINT 和 .bge-seat，两者必须指向同一席位。"
+    },
+    "HELP.formats": {
+      "en": "Use --human for plain text, --details for full technical info, --json for guided JSON, and --lang for one-time language selection.",
+      "zh": "用 --human 输出纯文字，--details 看技术详情，--json 获取带指引的 JSON，--lang 临时指定本次语言。"
+    },
+    "HELP.writes": {
+      "en": "Use a fresh --command-id for every write. If confirmation is lost, resend the exact same request.",
+      "zh": "每次写入都要换新的 --command-id；没收到回执时，只能一字不改地重发同一请求。"
+    },
+    "HELP.exits": {
+      "en": "Exits  0 success  1 error  2 rejected  3 refresh  4 no access  5 bad command",
+      "zh": "退出码  0 成功  1 出错  2 未接受  3 请刷新  4 无权访问  5 指令有误"
+    },
+    "HELP.request": {
+      "en": "Example input",
+      "zh": "输入示例"
+    },
+    "HELP.unavailable": {
+      "en": "Check the replay file and local address, or run bge serve --replay --help.",
+      "zh": "请检查回放文件和本机地址，或运行 bge serve --replay --help 查看用法。"
+    },
+    "HELP.port": {
+      "en": "Couldn't start the replay server. Try another free local port.",
+      "zh": "回放服务没能启动，请换一个空闲的本机端口。"
+    },
+    "HELP.join": {
+      "en": "Run the play command from your table host, and keep the host window open until the game ends.",
+      "zh": "请运行桌主发给您的进桌指令；对局结束前，开桌窗口需要一直保持开启。"
+    },
+    "HOST.created": {
+      "en": "Created {game} match {match}. Seats stay active for {ttl}.",
+      "zh": "已开设 {game} 对局 {match}，席位有效时长 {ttl}。"
+    },
+    "HOST.resumed": {
+      "en": "Resumed {game} match {match}. Seats stay active for {ttl}.",
+      "zh": "已续开 {game} 对局 {match}，席位有效时长 {ttl}。"
+    },
+    "HOST.store": {
+      "en": "Keep this terminal open, and keep the --store save folder private and outside Git.",
+      "zh": "请保持这个窗口开启，并把 --store 存档文件夹留在私人位置、放在 Git 仓库外。"
+    },
+    "HOST.human": {
+      "en": "Player seat {seat}: paste the next line into a fresh {shell} not linked to another seat.",
+      "zh": "玩家席位 {seat}：把下面这行复制到还没连过席位的新 {shell} 窗口运行。"
+    },
+    "HOST.agent": {
+      "en": "Automated seat {seat} started.",
+      "zh": "已启动托管席位 {seat}。"
+    },
+    "HOST.saved": {
+      "en": "Saved progress survives stop. Run the same command and save folder again to resume.",
+      "zh": "收桌后进度会保留，下次用同一存档文件夹重新运行这条指令就能续玩。"
+    },
+    "HOST.ready": {
+      "en": "Operator ready. Type status to check seats, or stop (or close input) to close the table.",
+      "zh": "牌桌已就绪。输入 status 看席位状态，输入 stop（或关闭输入）可保存并收桌。"
+    },
+    "HOST.status": {
+      "en": "Status for {match}",
+      "zh": "对局 {match} 的席位状态"
+    },
+    "HOST.active": {
+      "en": "active",
+      "zh": "在线"
+    },
+    "HOST.retired": {
+      "en": "retired",
+      "zh": "已离开"
+    },
+    "HOST.person": {
+      "en": "principal",
+      "zh": "玩家"
+    },
+    "HOST.delegate": {
+      "en": "delegate",
+      "zh": "托管席位"
+    },
+    "HOST.command": {
+      "en": "Type status to check seats, or stop to save and close.",
+      "zh": "请输入 status 查看席位，或输入 stop 保存并收桌。"
+    },
+    "HOST.closed": {
+      "en": "{seat} {role} retired.",
+      "zh": "{role} {seat} 已离开。"
+    },
+    "VIEW.zone": {
+      "en": "Zone     %s (%s)%s",
+      "zh": "区域     %s（%s）%s"
+    },
+    "VIEW.owner": {
+      "en": "  owner %s",
+      "zh": "  所属席位 %s"
+    },
+    "VIEW.entities": {
+      "en": "Entities  |%s",
+      "zh": "棋子  |%s"
+    },
+    "VIEW.unowned": {
+      "en": "Entities  |  no owner listed",
+      "zh": "棋子  |  未标明所属席位"
+    },
+    "VIEW.entity": {
+      "en": "  %s (%s) at %s",
+      "zh": "  %s（%s）位于 %s"
+    },
+    "VIEW.panel": {
+      "en": "Panel    %s (%s)",
+      "zh": "面板     %s（%s）"
+    },
+    "VIEW.track": {
+      "en": "Track    %s = %d  (%d..%d)",
+      "zh": "计数轨   %s = %d（%d 至 %d）"
+    },
+    "VIEW.checks": {
+      "en": "Version  %s  |  %d checks",
+      "zh": "版本     %s  |  共 %d 项检查"
+    },
+    "VIEW.check": {
+      "en": "Check    %s  ok=%t  %s",
+      "zh": "检查     %s  通过=%t  %s"
+    },
+    "VIEW.status": {
+      "en": "Lease    %d ms  |  delegated %t",
+      "zh": "玩家控制剩余 %d 毫秒  |  已开启托管 %t"
+    },
+    "VIEW.unlimited": {
+      "en": "unlimited",
+      "zh": "不限"
+    },
+    "VIEW.channel": {
+      "en": "Channel  %s (%s)  window %s  remaining %s",
+      "zh": "频道     %s（%s）  时段 %s  剩余 %s"
+    },
+    "VIEW.members": {
+      "en": "Members",
+      "zh": "成员"
+    },
+    "VIEW.activity": {
+      "en": "Lease    %d ms  |  ack %s",
+      "zh": "玩家控制剩余 %d 毫秒  |  回执 %s"
+    },
+    "VIEW.ack": {
+      "en": "Ack      %s",
+      "zh": "回执     %s"
+    },
+    "VIEW.revoke": {
+      "en": "Delegated %t  |  ack %s",
+      "zh": "已开启托管 %t  |  回执 %s"
+    },
+    "VIEW.sent": {
+      "en": "Sent     message %d  |  ack %s",
+      "zh": "已发送消息 %d  |  回执 %s"
+    },
+    "VIEW.inbox": {
+      "en": "Inbox    %d messages, continue after %d",
+      "zh": "收件箱   共 %d 条消息，下次从 %d 之后继续"
+    },
+    "VIEW.policy": {
+      "en": "Policy   %s  enabled %t",
+      "zh": "授权档位 %s  已启用 %t"
+    },
+    "VIEW.override": {
+      "en": "Override %s  %s",
+      "zh": "单项设置 %s  %s"
+    },
+    "VIEW.order": {
+      "en": "Order    %s  %s.%s %s %s",
+      "zh": "常设指令 %s  %s.%s %s %s"
+    },
+    "PILOT.stopped": {
+      "en": "Auto-play stopped (%s). Confirmed moves: %d.",
+      "zh": "自动推进已停止（%s），已确认落定 %d 步。"
+    },
+    "PILOT.code": {
+      "en": "Code",
+      "zh": "结果代码"
+    },
+    "PILOT.basis": {
+      "en": "Basis",
+      "zh": "决策编号"
+    },
+    "PILOT.stop": {
+      "en": "Stop",
+      "zh": "停止原因"
+    },
+    "PILOT.suggestions": {
+      "en": "Suggestions",
+      "zh": "建议"
+    },
+    "TURN.again": {
+      "en": "Play again",
+      "zh": "再玩一局"
+    },
+    "TURN.only_one": {
+      "en": "Only 1 is available right now. Type 1 to continue.",
+      "zh": "当前只有 1 可选，请输入 1 继续。"
+    },
+    "TURN.suggest_why": {
+      "en": "Did you mean why? Type why for an explanation.",
+      "zh": "您是想输入 why 吗？输入 why 即可查看说明。"
+    },
+    "DEMO.fresh": {
+      "en": "Started a fresh trial.",
+      "zh": "已为您开启新一局试玩。"
+    },
+    "EVENT.finish": {
+      "en": "Event {number}: seat {seat} chose Finish. That ended the trial right away, since it's the only move.",
+      "zh": "第 {number} 条记录：席位 {seat} 选择了“结束试玩”。试玩局只有这一步可选，确认后那一局随即结束了。"
+    },
+    "EVENT.undo": {
+      "en": "Event {number}: seat {seat} undid the previous move. The table restored the earlier position.",
+      "zh": "第 {number} 条记录：席位 {seat} 撤销了上一步，局面恢复到了行动之前。"
+    },
+    "EVENT.created": {
+      "en": "Event {number}: the table started a new game.",
+      "zh": "第 {number} 条记录：牌桌开启了新的一局。"
+    },
+    "EVENT.header": {
+      "en": "Event {number}",
+      "zh": "第 {number} 条记录"
+    },
+    "RULE.library": {
+      "en": "Installed rulebooks",
+      "zh": "已安装的规则书"
+    },
+    "RULE.trial": {
+      "en": "One-move trial",
+      "zh": "单步试玩"
+    },
+    "RULE.terms": {
+      "en": "English search terms: {words}",
+      "zh": "英文搜索词：{words}"
+    },
+    "RULE.not_found": {
+      "en": "Couldn't open this rulebook — missing file: {file}. See installed rulebooks:",
+      "zh": "打不开这本规则书，缺少文件：{file}。可查看已安装的规则书："
+    },
+    "RULE.original": {
+      "en": "The original English rule below is official.",
+      "zh": "以下为英文规则原文，请以原文为准。"
+    },
+    "RULE.search_help": {
+      "en": "Run bge rule to list installed rulebooks, or add a game name followed by a rule number or search words.",
+      "zh": "运行 bge rule 查看已安装的规则书，或在游戏名后加上规则编号或关键词直接查阅。"
+    },
+    "RULE.choose_book": {
+      "en": "Which book would you like to read?",
+      "zh": "您想看哪本规则书？"
+    },
+    "RULE.next": {
+      "en": "Next rule",
+      "zh": "下一条"
+    },
+    "RULE.part": {
+      "en": "First part",
+      "zh": "第一小节"
+    },
+    "RULE.mention": {
+      "en": "Mentioned here",
+      "zh": "文中提到"
+    },
+    "RULE.index": {
+      "en": "Back to contents",
+      "zh": "返回目录"
+    },
+    "RULE.examples": {
+      "en": "Try these commands to list the books, open a book, read a rule, or search the original English rules (Finish is an English search term):",
+      "zh": "试试下面这几条指令，可依次列出规则书、打开目录、查看单条规则，或搜索英文规则原文（Finish 是英文搜索词）："
+    },
+    "TURN.next_page": {
+      "en": "Type p for more choices.",
+      "zh": "输入 p 查看下一页选项。"
+    },
+    "TURN.back": {
+      "en": "Type b to go back one step or cancel to start this choice over.",
+      "zh": "输入 b 返回上一步，也可输入 cancel 或“取消”重新选择。"
+    },
+    "TURN.self_owner": {
+      "en": "Your visible pieces and tracks",
+      "zh": "您的可见棋子与计数轨"
+    },
+    "TURN.self_match": {
+      "en": "Match {match}  |  You",
+      "zh": "对局 {match}  |  您"
+    },
+    "EVENT.self_finish": {
+      "en": "Event {number}. You chose Finish. That was the only move in the demo, so confirming it ended that game.",
+      "zh": "第 {number} 条记录：您选择了“结束试玩”。试玩局只有这一步可选，确认后那一局随即结束了。"
+    },
+    "EVENT.self_undo": {
+      "en": "Event {number}. You took back the last move, restoring the previous position.",
+      "zh": "第 {number} 条记录：您撤销了上一步，局面恢复到了行动之前。"
+    },
+    "PLAY.solo": {
+      "en": "You're playing alone. There's nobody to wait for.",
+      "zh": "这是单人局，您不用等其他人。"
+    },
+    "PLAY.seconds_range": {
+      "en": "After w, enter a time from 0.001 to 60 seconds.",
+      "zh": "请在 w 后输入 0.001 到 60 之间的秒数。"
+    },
+    "PLAY.seconds": {
+      "en": "Waiting up to {seconds} seconds for an update…",
+      "zh": "正在等待更新，最多等 {seconds} 秒……"
+    },
+    "PLAY.wait_turn": {
+      "en": "It's another player's turn. Type w 2 to wait two seconds, v to refresh or l to read the log.",
+      "zh": "现在轮到其他玩家行动。输入 w 2 等 2 秒，v 刷新局面，l 看对局记录。"
+    },
+    "HELP.controls": {
+      "en": "Type + for more keys or q to quit.",
+      "zh": "输入 + 查看更多按键，或输入 q 离开。"
+    },
+    "HELP.pages": {
+      "en": "Use p for the next page, b to go back or cancel to start this choice over.",
+      "zh": "输入 p 翻到下一页，b 返回上一步，cancel 或“取消”重新选择。"
+    },
+    "HELP.inspect": {
+      "en": "Use i to see your pieces or v to refresh and clear your selection.",
+      "zh": "输入 i 查看己方棋子，v 刷新局面并清空当前选择。"
+    },
+    "HELP.wait_seconds": {
+      "en": "Use w to wait up to 1.5 seconds or w 5 to wait up to five seconds.",
+      "zh": "输入 w 最多等 1.5 秒，w 5 最多等 5 秒。"
+    },
+    "HELP.changes": {
+      "en": "Use u to undo or a to amend when offered.",
+      "zh": "输入 u 撤销或 a 修改上一步（有此选项时可用）。"
+    },
+    "HELP.confirm_now": {
+      "en": "Type y to confirm, n to go back or cancel to start over.",
+      "zh": "输入 y 确认，n 返回，cancel 或“取消”重新选择。"
+    },
+    "HELP.finished": {
+      "en": "The game is over. Choose a listed number or type l to read the log.",
+      "zh": "本局已结束。可输入列表里的编号，或输入 l 查看对局记录。"
+    },
+    "HELP.keys": {
+      "en": "Type ? to return to the main keys.",
+      "zh": "输入 ? 返回常用按键。"
+    },
+    "PLAY.one_second": {
+      "en": "Waiting up to one second for an update…",
+      "zh": "正在等待更新，最多等 1 秒……"
+    }
+  },
+  "situations": {
+    "USAGE": {
+      "en": {
+        "what": "That command couldn't be understood.",
+        "why": "Check the command name and options, or open help to see what you can run.",
+        "next": [
+          "bge --help"
+        ]
+      },
+      "zh": {
+        "what": "没看懂这条指令。",
+        "why": "请核对指令名和参数有没有写错，或先看看帮助说明。",
+        "next": [
+          "bge --help"
+        ]
+      }
+    },
+    "USAGE.command": {
+      "en": {
+        "what": "Check the options for bge {command}.",
+        "why": "A required detail is missing, or one of the options wasn't recognized.",
+        "next": [
+          "bge {command} --help"
+        ]
+      },
+      "zh": {
+        "what": "请检查 bge {command} 的参数。",
+        "why": "可能漏填了必要信息，或有参数写错了。",
+        "next": [
+          "bge {command} --help"
+        ]
+      }
+    },
+    "USAGE.language": {
+      "en": {
+        "what": "That language option couldn't be used.",
+        "why": "Pass --lang once with either en or zh.",
+        "next": [
+          "bge --lang en --help"
+        ]
+      },
+      "zh": {
+        "what": "无法选择这个语言设置。",
+        "why": "请只使用一次 --lang，并填 zh 或 en。",
+        "next": [
+          "bge --lang zh --help"
+        ]
+      }
+    },
+    "NOT_YOURS": {
+      "en": {
+        "what": "This seat isn't open to you right now.",
+        "why": "The table couldn't confirm that this window belongs to your seat.",
+        "next": [
+          "Ask the table host for a fresh play command."
+        ]
+      },
+      "zh": {
+        "what": "您现在用不了这个席位。",
+        "why": "牌桌没能确认这个窗口归属您的席位。",
+        "next": [
+          "请让桌主重新发一条进桌指令。"
+        ]
+      }
+    },
+    "INTERNAL": {
+      "en": {
+        "what": "That action couldn't be completed.",
+        "why": "BGE or the table ran into an unexpected problem.",
+        "next": [
+          "Check the table and game log before trying again."
+        ]
+      },
+      "zh": {
+        "what": "这次操作没能完成。",
+        "why": "BGE 或牌桌遇到了意外问题。",
+        "next": [
+          "请先查看牌桌状态和对局记录，再决定是否重试。"
+        ]
+      }
+    },
+    "STORE_FAULT.demo": {
+      "en": {
+        "what": "Couldn't open or save your DEMO game.",
+        "why": "Another window may already have DEMO open, or your home folder may not allow saving.",
+        "next": [
+          "Close any other DEMO window and check write permission on your home folder, then try again.",
+          "bge start demo"
+        ]
+      },
+      "zh": {
+        "what": "试玩进度打不开，也存不进去。",
+        "why": "可能另一个窗口正开着试玩，或者主目录没有写入权限。",
+        "next": [
+          "请关闭其他试玩窗口并检查主目录权限后再试。",
+          "bge start demo"
+        ]
+      }
+    },
+    "RULES_PINNED": {
+      "en": {
+        "what": "Couldn't load the rulebook edition used by this table.",
+        "why": "That edition is missing here or doesn't match the table's copy.",
+        "next": [
+          "Ask the table host to restore the matching rulebook files."
+        ]
+      },
+      "zh": {
+        "what": "打不开本局使用的规则书版本。",
+        "why": "本机缺少对应版本，或装的版本和牌桌对不上。",
+        "next": [
+          "请让桌主补齐或恢复与本局一致的规则书文件。"
+        ]
+      }
+    },
+    "UNKNOWN_REF": {
+      "en": {
+        "what": "Couldn't find that rule or event.",
+        "why": "No single rule or visible log entry matches what you entered.",
+        "next": [
+          "Check the number in the rule list or game log."
+        ]
+      },
+      "zh": {
+        "what": "没找到对应的规则或记录。",
+        "why": "您输入的编号找不到唯一匹配的规则或可见事件。",
+        "next": [
+          "请先核对规则目录或对局记录里的准确编号。"
+        ]
+      }
+    },
+    "UNKNOWN_REF.event": {
+      "en": {
+        "what": "Couldn't explain that event.",
+        "why": "It doesn't appear in your seat's visible game log.",
+        "next": [
+          "Type l 0 to read the game log and see its event numbers."
+        ]
+      },
+      "zh": {
+        "what": "查不到这条记录的说明。",
+        "why": "您当前席位的可见对局记录里没有这条事件。",
+        "next": [
+          "输入 l 0 从头查看对局记录与编号。"
+        ]
+      }
+    },
+    "UNSUPPORTED": {
+      "en": {
+        "what": "That action isn't available here.",
+        "why": "This copy of BGE or this table doesn't support it.",
+        "next": [
+          "bge --help"
+        ]
+      },
+      "zh": {
+        "what": "这里不支持这项操作。",
+        "why": "当前安装的 BGE 或这张牌桌没有提供这项功能。",
+        "next": [
+          "bge --help"
+        ]
+      }
+    },
+    "UNSUPPORTED.explain": {
+      "en": {
+        "what": "No public description is available for that item.",
+        "why": "This copy of BGE doesn't include a public note for it in this game.",
+        "next": [
+          "bge rule {game}"
+        ]
+      },
+      "zh": {
+        "what": "没查到这项内容的公开说明。",
+        "why": "当前安装的 BGE 里没有收录这款游戏的这项条目。",
+        "next": [
+          "bge rule {game}"
+        ]
+      }
+    },
+    "UNSUPPORTED.bound": {
+      "en": {
+        "what": "This seated window must read the table's own rulebook edition.",
+        "why": "BGE can't check offline notes against the edition this table is using.",
+        "next": [
+          "Look up a full rule reference shown at your table, or open a fresh window not linked to a seat."
+        ]
+      },
+      "zh": {
+        "what": "已入座的窗口只能查阅本局指定的规则版本。",
+        "why": "离线查询没法核对本机资料是不是和这张牌桌的版本一致。",
+        "next": [
+          "请用牌桌里显示的完整规则编号查询，或新开一个未入座的窗口再查。"
+        ]
+      }
+    },
+    "GAME": {
+      "en": {
+        "what": "That move isn't allowed right now.",
+        "why": "The game rules or current board position don't permit it.",
+        "next": [
+          "Check the cited rule and pick another listed move."
+        ]
+      },
+      "zh": {
+        "what": "这一步现在走不了。",
+        "why": "当前局面或游戏规则不允许这样走。",
+        "next": [
+          "请对照相关规则，改选列表里的其他可行行动。"
+        ]
+      }
+    },
+    "PLAY.confirm": {
+      "en": {
+        "what": "Nothing was changed yet.",
+        "why": "You're still looking at a preview, so your move isn't played until you confirm.",
+        "next": [
+          "Type y to confirm, or n to go back."
+        ]
+      },
+      "zh": {
+        "what": "这一步还没落定，局面没变。",
+        "why": "现在还停在预演阶段，需要您明确确认才会执行。",
+        "next": [
+          "输入 y 确认执行，或输入 n 返回。"
+        ]
+      }
+    },
+    "PLAY.saved": {
+      "en": {
+        "what": "Your confirmed DEMO moves are saved.",
+        "why": "Any choice you hadn't confirmed wasn't kept, and you can resume anytime.",
+        "next": [
+          "bge start demo"
+        ]
+      },
+      "zh": {
+        "what": "已确认的试玩进度保存好了。",
+        "why": "还没确认的选择不会写入，随时可以接着玩。",
+        "next": [
+          "bge start demo"
+        ]
+      }
+    },
+    "INTERNAL.turn": {
+      "en": {
+        "what": "Couldn't confirm that this seat is still connected.",
+        "why": "The table may have closed, or permission for this seat may have ended.",
+        "next": [
+          "Pause here and ask the table host to check your seat before continuing."
+        ]
+      },
+      "zh": {
+        "what": "没法确认这个席位还连着牌桌。",
+        "why": "牌桌可能已经收桌，或者这个席位的授权已经结束。",
+        "next": [
+          "请先停手，联系桌主检查席位状态后再继续。"
+        ]
+      }
+    }
+  }
+}

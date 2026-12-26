@@ -1,0 +1,13 @@
+// Installed only by the isolated G2 gate until the fixture lands.
+package bench
+
+import (
+	"bge.invalid/engine/gate/testgame"
+	"bge.invalid/engine/kernel/wire"
+)
+
+func init() {
+	workloads = append(workloads, workload{testgame.Factory(), testgame.Config(), wire.Action{Kind: "plot", Path: wire.Path{
+		{Name: "kind", IDs: []string{"plot"}}, {Name: "route", IDs: []string{"r00"}},
+	}}})
+}
